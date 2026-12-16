@@ -15,7 +15,7 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 - Perform data cleaning, preprocessing, and Exploratory Data Analysis.
 - Understand Feature Engineering and Feature Selection.
 - Implement Machine Learning algorithms from scratch and using libraries.
-- Understand model fitting, evaluation, and optimization.
+- Understand model training, evaluation, and optimization.
 - Explore Deep Learning and Generative AI.
 - Develop end-to-end Machine Learning projects.
 
@@ -28,6 +28,7 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 | Python Programming | Core Python, Data Structures, Functions, Modules |
 | Mathematics & Statistics | Linear Algebra, Probability, Statistics |
 | Data Analysis | NumPy, Pandas, Data Cleaning, EDA |
+| Data Preprocessing | Missing Values, Outliers, Encoding, Scaling |
 | Feature Engineering | Feature Selection, Transformation, Correlation |
 | Regression | Simple, Multiple, Polynomial Regression |
 | Regularization | Ridge, Lasso, Elastic Net |
@@ -130,7 +131,6 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 - Polynomial feature transformation.
 - Using `PolynomialFeatures`.
 - Comparing Linear and Polynomial Regression.
-- Visualizing polynomial regression curves.
 
 **3. Model Fitting**
 - Underfitting.
@@ -143,54 +143,98 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 - Understanding multicollinearity.
 - Variance Inflation Factor (VIF).
 - Identifying relationships between independent features.
-- Understanding the impact of correlated features.
 
 **5. Regularization Techniques**
-
-Ridge Regression:
-- L2 regularization.
-- Understanding the regularization parameter alpha.
-- Shrinking model coefficients.
-
-Lasso Regression:
-- L1 regularization.
-- Feature selection through coefficient reduction.
-- Understanding zero coefficients.
-
-Elastic Net:
-- Combination of L1 and L2 regularization.
-- Understanding `l1_ratio` and alpha.
+- Ridge Regression (L2 regularization).
+- Lasso Regression (L1 regularization).
+- Elastic Net (combination of L1 and L2 regularization).
+- Understanding regularization parameters.
+- Comparing model coefficients.
 
 **6. Model Comparison**
 - Comparing Linear, Ridge, and Lasso coefficients.
-- Comparing Elastic Net coefficients.
-- Visualizing coefficient differences using bar charts.
+- Visualizing coefficient differences.
 - Evaluating training and testing scores.
 
 ### Practical Labs
 
 | Notebook | Implementation |
 |---|---|
-| `Lab-01.ipynb` | Variance Inflation Factor (VIF) calculation |
-| `Lab-02.ipynb` | Scatter plots, pair plots and line charts |
+| `Lab-01.ipynb` | Variance Inflation Factor (VIF) |
+| `Lab-02.ipynb` | Regression data visualization |
 | `Lab-03.ipynb` | Linear Regression, Ridge, Lasso and Elastic Net |
-| `Lab-04.ipynb` | Exploratory Data Analysis on Advertising Dataset |
-| `Multiple-Linear-Regression-Housing-Case-Study.ipynb` | Housing price prediction using Multiple Linear Regression |
+| `Lab-04.ipynb` | Advertising dataset EDA and model building |
+| Housing Case Study | Multiple Linear Regression and statistical analysis |
 
 ### Dataset
 - `advertising_data.csv`
 
-### Housing Case Study
-A practical Multiple Linear Regression case study exploring:
-- Data understanding and visualization.
-- Categorical feature encoding.
-- Dummy variable creation.
-- Feature scaling.
-- Model building using Statsmodels.
-- Statistical significance and p-values.
-- Multicollinearity analysis using VIF.
-- Residual analysis.
-- Actual vs predicted value comparison.
+---
+
+## Day 06 – Data Preprocessing & Feature Transformation
+
+### Topics Covered
+
+**1. Data Type Handling**
+- Understanding data types using `df.info()`.
+- Matching column data types with the data dictionary.
+- Converting object columns into appropriate numerical types.
+- Using `astype()` and `replace()`.
+
+**2. Missing Value Handling**
+- Detecting missing values using `isnull().sum()`.
+- Calculating the percentage of missing values.
+- Removing missing observations using `dropna()`.
+- Mean imputation using `fillna()`.
+- Understanding when to drop or impute missing values.
+
+**3. Outlier Detection and Treatment**
+- Understanding the Interquartile Range (IQR).
+- Calculating Q1, Q3, and IQR.
+- Identifying lower and upper bounds.
+- Visualizing outliers using boxplots.
+- Removing outliers.
+- Replacing outliers with median values.
+
+**4. Categorical Encoding**
+- Converting categorical values into numerical representations.
+- Encoding using `map()`.
+- Encoding using `apply()`.
+- One-Hot Encoding using `pd.get_dummies()`.
+
+**5. Feature Scaling**
+- Understanding the importance of data normalization.
+- Min-Max Scaling.
+- Standard Scaling.
+- Using `MinMaxScaler`.
+- Using `StandardScaler`.
+- Understanding why numerical features may require scaling.
+
+**6. Feature Engineering**
+- Deriving new features from existing columns.
+- Converting columns into datetime format.
+- Calculating experience from date-of-joining information.
+
+**7. Additional Preprocessing Concepts**
+- Removing duplicate records using `drop_duplicates()`.
+- Understanding class distribution and class balancing.
+- Introduction to dimensionality reduction.
+- Understanding Principal Component Analysis (PCA).
+- Correlation heatmaps.
+- Pair plot visualization.
+
+### Practical Implementation
+
+| File | Description |
+|---|---|
+| `data_preprocessing.ipynb` | Hands-on implementation of data cleaning, missing value treatment, outlier handling, categorical encoding, scaling, feature derivation and EDA |
+
+### Libraries Used
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
 
 ---
 
@@ -229,15 +273,16 @@ Machine-Learning-Journey/
 │   ├── Demo_day4.ipynb
 │   └── Demo2_Day4.ipynb
 │
-└── Day-05/
-    ├── Day5.txt
-    ├── Lab-01.ipynb
-    ├── Lab-02.ipynb
-    ├── Lab-03.ipynb
-    ├── Lab-04.ipynb
-    ├── Multiple-Linear-Regression-Housing-Case-Study.ipynb
-    └── datasets/
-        └── advertising_data.csv
+├── Day-05/
+│   ├── Day5.txt
+│   ├── Lab-01.ipynb
+│   ├── Lab-02.ipynb
+│   ├── Lab-03.ipynb
+│   ├── Lab-04.ipynb
+│   └── Multiple-Linear-Regression-Housing-Case-Study.ipynb
+│
+└── Day-06/
+    └── data_preprocessing.ipynb
 ```
 
 ---
@@ -247,6 +292,7 @@ Machine-Learning-Journey/
 - [x] Day 01 – Python Fundamentals & Data Processing
 - [x] Day 04 – Pandas, EDA & Linear Regression
 - [x] Day 05 – Multiple & Polynomial Regression, Regularization
+- [x] Day 06 – Data Preprocessing & Feature Transformation
 - [ ] Statistics and Probability
 - [ ] Advanced Feature Engineering
 - [ ] Classification Algorithms
@@ -264,7 +310,7 @@ Machine-Learning-Journey/
 
 My learning approach focuses on:
 
-1. Understanding the concepts and underlying mathematics.
+1. Understanding concepts and their underlying mathematics.
 2. Implementing algorithms through practical coding.
 3. Exploring different approaches to solving problems.
 4. Analyzing model performance and evaluation metrics.
