@@ -14,8 +14,9 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 - Understand Mathematics, Statistics, and Probability for Machine Learning.
 - Perform data cleaning, preprocessing, and Exploratory Data Analysis.
 - Understand Feature Engineering and Feature Selection.
-- Implement Machine Learning algorithms from scratch and using libraries.
+- Implement Machine Learning algorithms using Python libraries.
 - Understand model training, evaluation, and optimization.
+- Explore supervised and unsupervised learning techniques.
 - Explore Deep Learning and Generative AI.
 - Develop end-to-end Machine Learning projects.
 
@@ -33,9 +34,10 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 | Regression | Simple, Multiple, Polynomial Regression |
 | Regularization | Ridge, Lasso, Elastic Net |
 | Model Evaluation | MAE, MSE, RMSE, R² Score |
-| Classification | Logistic Regression, Decision Trees, Random Forest |
-| Unsupervised Learning | Clustering, Dimensionality Reduction |
-| Advanced ML | Time Series, Ensemble Learning, XGBoost |
+| Classification | Logistic Regression, KNN, Decision Trees, QDA, LDA |
+| Ensemble Learning | Voting, Bagging, Boosting, XGBoost |
+| Unsupervised Learning | K-Means, Hierarchical Clustering, Dimensionality Reduction |
+| Advanced ML | Model Optimization, Feature Engineering |
 | Deep Learning | ANN, CNN, RNN, LSTM, GRU, YOLO |
 | Generative AI | LLMs, Prompt Engineering, RAG, MCP, AI Agents |
 
@@ -46,6 +48,7 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 ## Day 01 – Python Fundamentals & Data Processing
 
 ### Topics Covered
+
 - Python data types and type conversion.
 - String indexing, slicing, and splitting.
 - Loops and conditional statements.
@@ -59,12 +62,14 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 - Code profiling using `cProfile`.
 
 ### Practical Exercises
+
 - Numerical data extraction and aggregation.
-- Solving problems using loops, list comprehension, and map.
+- Solving problems using loops, list comprehension, and `map()`.
 - String manipulation and data transformation.
 - Dictionary lookup and nested data processing.
 
 ### Files
+
 - `Day1.txt`
 - `sample_question_1.ipynb`
 - `sample_question_2.ipynb`
@@ -103,6 +108,7 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 - Regression model evaluation.
 
 ### Practical Exercises
+
 - Creating and inspecting Pandas DataFrames.
 - Visualizing relationships between variables.
 - Implementing Linear Regression.
@@ -110,6 +116,7 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 - Working with regression evaluation metrics.
 
 ### Files
+
 - `Day4.txt`
 - `Demo_day4.ipynb`
 - `Demo2_Day4.ipynb`
@@ -164,10 +171,7 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 | `Lab-02.ipynb` | Regression data visualization |
 | `Lab-03.ipynb` | Linear Regression, Ridge, Lasso and Elastic Net |
 | `Lab-04.ipynb` | Advertising dataset EDA and model building |
-| Housing Case Study | Multiple Linear Regression and statistical analysis |
-
-### Dataset
-- `advertising_data.csv`
+| `Multiple-Linear-Regression-Housing-Case-Study.ipynb` | Multiple Linear Regression and statistical analysis |
 
 ---
 
@@ -219,9 +223,18 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 - Pair plot visualization.
 
 ### Practical Implementation
+
 - `data_preprocessing.ipynb`
 
+### Supporting Files
+
+- `Day6.txt`
+- `LAB73.csv`
+- `LAB74.csv`
+- `LAB75.csv`
+
 ### Libraries Used
+
 - NumPy
 - Pandas
 - Matplotlib
@@ -232,13 +245,15 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 
 # Machine Learning – Classification & Ensemble Learning
 
+## Day 08 – Decision Trees, Ensemble Learning & XGBoost
+
 This section focuses on classification algorithms, decision tree optimization, ensemble techniques, and gradient boosting models.
 
-## 1. Decision Tree Classification
+### 1. Decision Tree Classification
 
 **Dataset:** Breast Cancer Wisconsin Dataset
 
-### Topics Covered
+**Topics Covered**
 - Loading and exploring the dataset.
 - Feature and target selection.
 - Train-test splitting with stratification.
@@ -254,16 +269,16 @@ This section focuses on classification algorithms, decision tree optimization, e
 
 **Notebook:** `Lab01-DecisionTree-GridSearchCV.ipynb`
 
-## 2. Voting Classifier
+### 2. Voting Classifier
 
 Implemented ensemble classification by combining multiple individual classifiers.
 
-### Models Used
+**Models Used**
 - Logistic Regression
 - Random Forest Classifier
 - Support Vector Machine (SVM)
 
-### Topics Covered
+**Topics Covered**
 - Understanding ensemble learning.
 - Hard Voting.
 - Soft Voting.
@@ -277,11 +292,11 @@ Implemented ensemble classification by combining multiple individual classifiers
 
 **Notebook:** `Lab02-VotingEnsemble.ipynb`
 
-## 3. Bagging – Bootstrap Aggregating
+### 3. Bagging – Bootstrap Aggregating
 
 Implemented Bagging Classification using Decision Trees.
 
-### Topics Covered
+**Topics Covered**
 - Understanding Bootstrap Aggregating.
 - Generating synthetic classification data using `make_moons()`.
 - Using Decision Tree as a base estimator.
@@ -292,11 +307,11 @@ Implemented Bagging Classification using Decision Trees.
 
 **Notebook:** `Lab02-BaggingEnsemble.ipynb`
 
-## 4. Boosting – AdaBoost
+### 4. Boosting – AdaBoost
 
 Implemented Adaptive Boosting for classification.
 
-### Topics Covered
+**Topics Covered**
 - Understanding Boosting.
 - Understanding weak learners.
 - Using Decision Stumps as base estimators.
@@ -307,13 +322,13 @@ Implemented Adaptive Boosting for classification.
 
 **Notebook:** `Lab02-boosting.ipynb`
 
-## 5. XGBoost Regression
+### 5. XGBoost Regression
 
 Implemented Extreme Gradient Boosting for a regression problem.
 
 **Dataset:** Diabetes Dataset from Scikit-learn.
 
-### Topics Covered
+**Topics Covered**
 - Understanding XGBoost Regression.
 - Loading the Diabetes dataset.
 - Feature and target separation.
@@ -323,7 +338,7 @@ Implemented Extreme Gradient Boosting for a regression problem.
 - Model training and prediction.
 - Evaluating regression performance.
 
-### Evaluation Metrics
+**Evaluation Metrics**
 - Mean Squared Error (MSE).
 - Root Mean Squared Error (RMSE).
 - R² Score.
@@ -335,13 +350,13 @@ Implemented Extreme Gradient Boosting for a regression problem.
 
 **Notebook:** `Lab03-XGBoost.ipynb`
 
-## 6. XGBoost Classification
+### 6. XGBoost Classification
 
 Implemented Extreme Gradient Boosting for a classification problem.
 
 **Dataset:** Breast Cancer Wisconsin Dataset.
 
-### Topics Covered
+**Topics Covered**
 - Loading the Breast Cancer dataset.
 - Feature and target separation.
 - Stratified train-test splitting.
@@ -351,7 +366,7 @@ Implemented Extreme Gradient Boosting for a classification problem.
 - Evaluating classification performance.
 - Classification report.
 
-### Evaluation Metrics
+**Evaluation Metrics**
 - Accuracy.
 - Precision.
 - Recall.
@@ -361,12 +376,128 @@ Implemented Extreme Gradient Boosting for a classification problem.
 
 **Notebook:** `Lab03-XGBoostClassifier.ipynb`
 
-### Libraries Used
-- Scikit-learn
-- XGBoost
-- NumPy
-- Pandas
-- Matplotlib
+### Day 08 Files
+
+- `Lab01-DecisionTree-GridSearchCV.ipynb`
+- `Lab02-VotingEnsemble.ipynb`
+- `Lab02-BaggingEnsemble.ipynb`
+- `Lab02-boosting.ipynb`
+- `Lab03-XGBoost.ipynb`
+- `Lab03-XGBoostClassifier.ipynb`
+
+---
+
+## Day 09 – KNN, LDA, QDA & Clustering
+
+This section focuses on distance-based classification, discriminant analysis, and unsupervised learning algorithms.
+
+### 1. K-Nearest Neighbors (KNN)
+
+**Dataset:** Breast Cancer Wisconsin Dataset
+
+**Topics Covered**
+- Understanding the K-Nearest Neighbors algorithm.
+- Feature and target selection.
+- Removing unnecessary ID and unnamed columns.
+- Train-test splitting.
+- Feature scaling using `StandardScaler`.
+- Training a KNN Classifier.
+- Understanding the role of K.
+- Comparing error rates for different K values.
+- Evaluating model performance.
+- Confusion matrix and classification report.
+
+**Observed Accuracy:** 95.61%
+
+**Notebook:** `Lab01-KNNClassifier.ipynb`
+
+### 2. Linear Discriminant Analysis (LDA)
+
+**Dataset:** T-shirt Size Dataset
+
+**Topics Covered**
+- Understanding Linear Discriminant Analysis.
+- Working with height and weight features.
+- Preparing training and testing data.
+- Training an LDA model.
+- Making predictions.
+- Evaluating classification performance.
+
+**Notebook:** `Lab02-LDA.ipynb`
+
+### 3. Quadratic Discriminant Analysis (QDA)
+
+**Dataset:** Iris Dataset
+
+**Topics Covered**
+- Understanding Quadratic Discriminant Analysis.
+- Exploratory Data Analysis.
+- Pair plot visualization.
+- Feature and target separation.
+- Stratified train-test splitting.
+- Training a QDA classifier.
+- Confusion matrix and classification report.
+- Predicting the class of a new flower.
+
+**Observed Accuracy:** 100% on the notebook's test split.
+
+**Notebook:** `Lab02-QDA.ipynb`
+
+### 4. K-Means Clustering
+
+**Dataset:** Bank Marketing Dataset
+
+**Topics Covered**
+- Understanding unsupervised learning.
+- Preparing numerical features.
+- Feature scaling using `StandardScaler`.
+- Understanding K-Means clustering.
+- Finding the optimal number of clusters using the Elbow Method.
+- Applying K-Means with 3 clusters.
+- Dimensionality reduction using PCA for visualization.
+- Cluster analysis.
+- Comparing cluster distribution with the original target distribution.
+- Evaluating clustering using the Silhouette Score.
+
+**Observed Silhouette Score:** 0.4411
+
+**Notebook:** `Lab03-KMeansClustering.ipynb`
+
+### 5. Hierarchical Clustering
+
+**Dataset:** Bank Marketing Dataset
+
+**Topics Covered**
+- Understanding hierarchical clustering.
+- Preparing and scaling numerical features.
+- Sampling data for clustering.
+- Understanding Ward linkage.
+- Creating and interpreting a dendrogram.
+- Applying Agglomerative Clustering.
+- Visualizing clusters using PCA.
+- Evaluating clustering using the Silhouette Score.
+
+**Observed Silhouette Score:** 0.3602
+
+**Notebook:** `Lab04-HierarchicalClustering&Dendogram.ipynb`
+
+### Day 09 Files
+
+- `Lab01-KNNClassifier.ipynb`
+- `Lab02-LDA.ipynb`
+- `Lab02-QDA.ipynb`
+- `Lab03-KMeansClustering.ipynb`
+- `Lab04-HierarchicalClustering&Dendogram.ipynb`
+
+### Datasets
+
+- `KNNAlgorithmDataset.csv`
+- `LDA.csv`
+- `iris.csv`
+- `bankmarketing.csv`
+- `newhousing.csv`
+
+**Note:** The reported scores are results from the specific notebook experiments and test splits. They should not be interpreted as guaranteed performance on unseen datasets.
 
 ---
 
@@ -379,6 +510,7 @@ Implemented Extreme Gradient Boosting for a classification problem.
 | Visualization | Matplotlib, Seaborn |
 | Machine Learning | Scikit-learn, XGBoost |
 | Statistical Modeling | Statsmodels |
+| Clustering | K-Means, Hierarchical Clustering |
 | Notebook Environment | Jupyter Notebook |
 | Version Control | Git, GitHub |
 
@@ -420,13 +552,27 @@ Machine-Learning-Journey/
 │   ├── LAB74.csv
 │   └── LAB75.csv
 │
-└── scikit-learn/
-    ├── Lab01-DecisionTree-GridSearchCV.ipynb
-    ├── Lab02-VotingEnsemble.ipynb
-    ├── Lab02-BaggingEnsemble.ipynb
-    ├── Lab02-boosting.ipynb
-    ├── Lab03-XGBoost.ipynb
-    └── Lab03-XGBoostClassifier.ipynb
+├── Day08/
+│   ├── Lab01-DecisionTree-GridSearchCV.ipynb
+│   ├── Lab02-VotingEnsemble.ipynb
+│   ├── Lab02-BaggingEnsemble.ipynb
+│   ├── Lab02-boosting.ipynb
+│   ├── Lab03-XGBoost.ipynb
+│   └── Lab03-XGBoostClassifier.ipynb
+│
+├── Day09/
+│   ├── Lab01-KNNClassifier.ipynb
+│   ├── Lab02-LDA.ipynb
+│   ├── Lab02-QDA.ipynb
+│   ├── Lab03-KMeansClustering.ipynb
+│   └── Lab04-HierarchicalClustering&Dendogram.ipynb
+│
+└── datasets/
+    ├── KNNAlgorithmDataset.csv
+    ├── LDA.csv
+    ├── iris.csv
+    ├── bankmarketing.csv
+    └── newhousing.csv
 ```
 
 ---
@@ -437,13 +583,9 @@ Machine-Learning-Journey/
 - [x] Day 04 – Pandas, EDA & Linear Regression
 - [x] Day 05 – Multiple & Polynomial Regression, Regularization
 - [x] Day 06 – Data Preprocessing & Feature Transformation
-- [x] Decision Tree Classification and Hyperparameter Tuning
-- [x] Ensemble Learning – Voting, Bagging and AdaBoost
-- [x] XGBoost Regression
-- [x] XGBoost Classification
-- [ ] Statistics and Probability
+- [x] Day 08 – Decision Trees, Ensemble Learning & XGBoost
+- [x] Day 09 – KNN, LDA, QDA & Clustering
 - [ ] Advanced Feature Engineering
-- [ ] Unsupervised Learning
 - [ ] Model Optimization
 - [ ] Machine Learning Deployment
 - [ ] Deep Learning
