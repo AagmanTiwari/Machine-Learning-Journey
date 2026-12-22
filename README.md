@@ -24,22 +24,22 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 
 ## 📚 Learning Roadmap
 
-| Domain | Topics |
-|---|---|
-| Python Programming | Core Python, Data Structures, Functions, Modules |
-| Mathematics & Statistics | Linear Algebra, Probability, Statistics |
-| Data Analysis | NumPy, Pandas, Data Cleaning, EDA |
-| Data Preprocessing | Missing Values, Outliers, Encoding, Scaling |
-| Feature Engineering | Feature Selection, Transformation, Correlation |
-| Regression | Simple, Multiple, Polynomial Regression |
-| Regularization | Ridge, Lasso, Elastic Net |
-| Model Evaluation | MAE, MSE, RMSE, R² Score |
-| Classification | Logistic Regression, KNN, Decision Trees, QDA, LDA |
-| Ensemble Learning | Voting, Bagging, Boosting, XGBoost |
-| Unsupervised Learning | K-Means, Hierarchical Clustering, Dimensionality Reduction |
-| Advanced ML | Model Optimization, Feature Engineering |
-| Deep Learning | ANN, CNN, RNN, LSTM, GRU, YOLO |
-| Generative AI | LLMs, Prompt Engineering, RAG, MCP, AI Agents |
+| Domain                   | Topics                                                     |
+| ------------------------ | ---------------------------------------------------------- |
+| Python Programming       | Core Python, Data Structures, Functions, Modules           |
+| Mathematics & Statistics | Linear Algebra, Probability, Statistics                    |
+| Data Analysis            | NumPy, Pandas, Data Cleaning, EDA                          |
+| Data Preprocessing       | Missing Values, Outliers, Encoding, Scaling                |
+| Feature Engineering      | Feature Selection, Transformation, Correlation             |
+| Regression               | Simple, Multiple, Polynomial Regression                    |
+| Regularization           | Ridge, Lasso, Elastic Net                                  |
+| Model Evaluation         | MAE, MSE, RMSE, R² Score                                   |
+| Classification           | Logistic Regression, KNN, Decision Trees, QDA, LDA         |
+| Ensemble Learning        | Voting, Bagging, Boosting, XGBoost                         |
+| Unsupervised Learning    | K-Means, Hierarchical Clustering, Dimensionality Reduction |
+| Advanced ML              | Model Optimization, Feature Engineering                    |
+| Deep Learning            | ANN, CNN, RNN, LSTM, GRU, YOLO                             |
+| Generative AI            | LLMs, Prompt Engineering, RAG, MCP, AI Agents              |
 
 ---
 
@@ -85,12 +85,14 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 ### Topics Covered
 
 **Pandas**
+
 - Series and DataFrame.
 - DataFrame creation and inspection.
 - Data types and missing-value identification.
 - Data cleaning and preprocessing concepts.
 
 **Exploratory Data Analysis**
+
 - Data distribution visualization.
 - Pair plots.
 - Scatter plots.
@@ -98,11 +100,13 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 - Heatmaps using Seaborn.
 
 **Feature Engineering**
+
 - Understanding linear and non-linear relationships.
 - Feature and target selection.
 - Understanding correlation between variables.
 
 **Linear Regression**
+
 - Model creation and fitting.
 - Training and prediction.
 - Regression model evaluation.
@@ -128,18 +132,21 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 ### Topics Covered
 
 **1. Multiple Linear Regression**
+
 - Selecting independent variables (X) and dependent variable (Y).
 - Understanding multiple input features.
 - Model training and prediction.
 - Training and testing performance.
 
 **2. Polynomial Regression**
+
 - Understanding non-linear relationships.
 - Polynomial feature transformation.
 - Using `PolynomialFeatures`.
 - Comparing Linear and Polynomial Regression.
 
 **3. Model Fitting**
+
 - Underfitting.
 - Best fit.
 - Overfitting.
@@ -147,11 +154,13 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 - Train-test splitting using `train_test_split()`.
 
 **4. Multicollinearity**
+
 - Understanding multicollinearity.
 - Variance Inflation Factor (VIF).
 - Identifying relationships between independent features.
 
 **5. Regularization Techniques**
+
 - Ridge Regression (L2 regularization).
 - Lasso Regression (L1 regularization).
 - Elastic Net (combination of L1 and L2 regularization).
@@ -159,18 +168,19 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 - Comparing model coefficients.
 
 **6. Model Comparison**
+
 - Comparing Linear, Ridge, and Lasso coefficients.
 - Visualizing coefficient differences.
 - Evaluating training and testing scores.
 
 ### Practical Labs
 
-| Notebook | Implementation |
-|---|---|
-| `Lab-01.ipynb` | Variance Inflation Factor (VIF) |
-| `Lab-02.ipynb` | Regression data visualization |
-| `Lab-03.ipynb` | Linear Regression, Ridge, Lasso and Elastic Net |
-| `Lab-04.ipynb` | Advertising dataset EDA and model building |
+| Notebook                                              | Implementation                                      |
+| ----------------------------------------------------- | --------------------------------------------------- |
+| `Lab-01.ipynb`                                        | Variance Inflation Factor (VIF)                     |
+| `Lab-02.ipynb`                                        | Regression data visualization                       |
+| `Lab-03.ipynb`                                        | Linear Regression, Ridge, Lasso and Elastic Net     |
+| `Lab-04.ipynb`                                        | Advertising dataset EDA and model building          |
 | `Multiple-Linear-Regression-Housing-Case-Study.ipynb` | Multiple Linear Regression and statistical analysis |
 
 ---
@@ -180,18 +190,21 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 ### Topics Covered
 
 **1. Data Type Handling**
+
 - Understanding data types using `df.info()`.
 - Matching column data types with the data dictionary.
 - Converting object columns into appropriate numerical types.
 - Using `astype()` and `replace()`.
 
 **2. Missing Value Handling**
+
 - Detecting missing values using `isnull().sum()`.
 - Calculating the percentage of missing values.
 - Removing missing observations using `dropna()`.
 - Mean imputation using `fillna()`.
 
 **3. Outlier Detection and Treatment**
+
 - Understanding the Interquartile Range (IQR).
 - Calculating Q1, Q3, and IQR.
 - Identifying lower and upper bounds.
@@ -200,22 +213,26 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 - Replacing outliers with median values.
 
 **4. Categorical Encoding**
+
 - Encoding using `map()`.
 - Encoding using `apply()`.
 - One-Hot Encoding using `pd.get_dummies()`.
 
 **5. Feature Scaling**
+
 - Min-Max Scaling.
 - Standard Scaling.
 - Using `MinMaxScaler`.
 - Using `StandardScaler`.
 
 **6. Feature Engineering**
+
 - Deriving new features from existing columns.
 - Converting columns into datetime format.
 - Calculating experience from date-of-joining information.
 
 **7. Additional Preprocessing Concepts**
+
 - Removing duplicate records.
 - Understanding class distribution and class balancing.
 - Introduction to Principal Component Analysis (PCA).
@@ -254,6 +271,7 @@ This section focuses on classification algorithms, decision tree optimization, e
 **Dataset:** Breast Cancer Wisconsin Dataset
 
 **Topics Covered**
+
 - Loading and exploring the dataset.
 - Feature and target selection.
 - Train-test splitting with stratification.
@@ -274,11 +292,13 @@ This section focuses on classification algorithms, decision tree optimization, e
 Implemented ensemble classification by combining multiple individual classifiers.
 
 **Models Used**
+
 - Logistic Regression
 - Random Forest Classifier
 - Support Vector Machine (SVM)
 
 **Topics Covered**
+
 - Understanding ensemble learning.
 - Hard Voting.
 - Soft Voting.
@@ -287,6 +307,7 @@ Implemented ensemble classification by combining multiple individual classifiers
 - Evaluating classification accuracy.
 
 **Observed Results**
+
 - Hard Voting Accuracy: 86.4%
 - Soft Voting Accuracy: 87.2%
 
@@ -297,6 +318,7 @@ Implemented ensemble classification by combining multiple individual classifiers
 Implemented Bagging Classification using Decision Trees.
 
 **Topics Covered**
+
 - Understanding Bootstrap Aggregating.
 - Generating synthetic classification data using `make_moons()`.
 - Using Decision Tree as a base estimator.
@@ -312,6 +334,7 @@ Implemented Bagging Classification using Decision Trees.
 Implemented Adaptive Boosting for classification.
 
 **Topics Covered**
+
 - Understanding Boosting.
 - Understanding weak learners.
 - Using Decision Stumps as base estimators.
@@ -329,6 +352,7 @@ Implemented Extreme Gradient Boosting for a regression problem.
 **Dataset:** Diabetes Dataset from Scikit-learn.
 
 **Topics Covered**
+
 - Understanding XGBoost Regression.
 - Loading the Diabetes dataset.
 - Feature and target separation.
@@ -339,11 +363,13 @@ Implemented Extreme Gradient Boosting for a regression problem.
 - Evaluating regression performance.
 
 **Evaluation Metrics**
+
 - Mean Squared Error (MSE).
 - Root Mean Squared Error (RMSE).
 - R² Score.
 
 **Observed Results**
+
 - MSE: 3089.28
 - RMSE: 55.58
 - R² Score: 0.417
@@ -357,6 +383,7 @@ Implemented Extreme Gradient Boosting for a classification problem.
 **Dataset:** Breast Cancer Wisconsin Dataset.
 
 **Topics Covered**
+
 - Loading the Breast Cancer dataset.
 - Feature and target separation.
 - Stratified train-test splitting.
@@ -367,6 +394,7 @@ Implemented Extreme Gradient Boosting for a classification problem.
 - Classification report.
 
 **Evaluation Metrics**
+
 - Accuracy.
 - Precision.
 - Recall.
@@ -387,15 +415,16 @@ Implemented Extreme Gradient Boosting for a classification problem.
 
 ---
 
-## Day 09 – KNN, LDA, QDA & Clustering
+## Day 09 – KNN, LDA, QDA, Clustering & PCA
 
-This section focuses on distance-based classification, discriminant analysis, and unsupervised learning algorithms.
+This section focuses on distance-based classification, discriminant analysis, unsupervised learning, and dimensionality reduction techniques.
 
 ### 1. K-Nearest Neighbors (KNN)
 
 **Dataset:** Breast Cancer Wisconsin Dataset
 
 **Topics Covered**
+
 - Understanding the K-Nearest Neighbors algorithm.
 - Feature and target selection.
 - Removing unnecessary ID and unnamed columns.
@@ -416,6 +445,7 @@ This section focuses on distance-based classification, discriminant analysis, an
 **Dataset:** T-shirt Size Dataset
 
 **Topics Covered**
+
 - Understanding Linear Discriminant Analysis.
 - Working with height and weight features.
 - Preparing training and testing data.
@@ -430,6 +460,7 @@ This section focuses on distance-based classification, discriminant analysis, an
 **Dataset:** Iris Dataset
 
 **Topics Covered**
+
 - Understanding Quadratic Discriminant Analysis.
 - Exploratory Data Analysis.
 - Pair plot visualization.
@@ -448,6 +479,7 @@ This section focuses on distance-based classification, discriminant analysis, an
 **Dataset:** Bank Marketing Dataset
 
 **Topics Covered**
+
 - Understanding unsupervised learning.
 - Preparing numerical features.
 - Feature scaling using `StandardScaler`.
@@ -468,6 +500,7 @@ This section focuses on distance-based classification, discriminant analysis, an
 **Dataset:** Bank Marketing Dataset
 
 **Topics Covered**
+
 - Understanding hierarchical clustering.
 - Preparing and scaling numerical features.
 - Sampling data for clustering.
@@ -481,6 +514,43 @@ This section focuses on distance-based classification, discriminant analysis, an
 
 **Notebook:** `Lab04-HierarchicalClustering&Dendogram.ipynb`
 
+### 6. Principal Component Analysis (PCA) with Linear Regression
+
+**Dataset:** `newhousing.csv`
+
+**Topics Covered**
+
+- Understanding dimensionality reduction using PCA.
+- Loading and exploring the housing dataset.
+- Exploratory Data Analysis using histograms and correlation heatmaps.
+- Separating independent features (X) and target variable (y).
+- Train-test splitting.
+- Feature scaling using `StandardScaler`.
+- Applying PCA with 95% explained variance retention.
+- Reducing 15 original features to 12 principal components.
+- Building a Linear Regression model using PCA-transformed features.
+- Making predictions and evaluating model performance.
+- Comparing Linear Regression with and without PCA.
+
+**Evaluation Metrics**
+
+- Mean Absolute Error (MAE).
+- Mean Squared Error (MSE).
+- Root Mean Squared Error (RMSE).
+- R² Score.
+
+**Observed Results**
+
+- PCA model R² Score: 0.6784
+- Model without PCA R² Score: 0.6815
+- Original Features: 15
+- PCA Components: 12
+- Explained Variance Retention: 95%
+
+**Conclusion:** PCA reduced the feature dimensionality from 15 to 12 components while retaining 95% of the variance. However, the Linear Regression model without PCA achieved a slightly higher R² score in this experiment.
+
+**Notebook:** `Lab05-PCA.ipynb`
+
 ### Day 09 Files
 
 - `Lab01-KNNClassifier.ipynb`
@@ -488,6 +558,7 @@ This section focuses on distance-based classification, discriminant analysis, an
 - `Lab02-QDA.ipynb`
 - `Lab03-KMeansClustering.ipynb`
 - `Lab04-HierarchicalClustering&Dendogram.ipynb`
+- `Lab05-PCA.ipynb`
 
 ### Datasets
 
@@ -503,16 +574,17 @@ This section focuses on distance-based classification, discriminant analysis, an
 
 ## 🛠️ Technologies & Tools
 
-| Category | Technologies |
-|---|---|
-| Programming | Python |
-| Data Manipulation | NumPy, Pandas |
-| Visualization | Matplotlib, Seaborn |
-| Machine Learning | Scikit-learn, XGBoost |
-| Statistical Modeling | Statsmodels |
-| Clustering | K-Means, Hierarchical Clustering |
-| Notebook Environment | Jupyter Notebook |
-| Version Control | Git, GitHub |
+| Category                 | Technologies                     |
+| ------------------------ | -------------------------------- |
+| Programming              | Python                           |
+| Data Manipulation        | NumPy, Pandas                    |
+| Visualization            | Matplotlib, Seaborn              |
+| Machine Learning         | Scikit-learn, XGBoost            |
+| Statistical Modeling     | Statsmodels                      |
+| Clustering               | K-Means, Hierarchical Clustering |
+| Dimensionality Reduction | PCA                              |
+| Notebook Environment     | Jupyter Notebook                 |
+| Version Control          | Git, GitHub                      |
 
 ---
 
@@ -565,7 +637,8 @@ Machine-Learning-Journey/
 │   ├── Lab02-LDA.ipynb
 │   ├── Lab02-QDA.ipynb
 │   ├── Lab03-KMeansClustering.ipynb
-│   └── Lab04-HierarchicalClustering&Dendogram.ipynb
+│   ├── Lab04-HierarchicalClustering&Dendogram.ipynb
+│   └── Lab05-PCA.ipynb
 │
 └── datasets/
     ├── KNNAlgorithmDataset.csv
@@ -584,7 +657,7 @@ Machine-Learning-Journey/
 - [x] Day 05 – Multiple & Polynomial Regression, Regularization
 - [x] Day 06 – Data Preprocessing & Feature Transformation
 - [x] Day 08 – Decision Trees, Ensemble Learning & XGBoost
-- [x] Day 09 – KNN, LDA, QDA & Clustering
+- [x] Day 09 – KNN, LDA, QDA, Clustering & PCA
 - [ ] Advanced Feature Engineering
 - [ ] Model Optimization
 - [ ] Machine Learning Deployment
