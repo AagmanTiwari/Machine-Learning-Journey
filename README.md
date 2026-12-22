@@ -572,6 +572,50 @@ This section focuses on distance-based classification, discriminant analysis, un
 
 ---
 
+## Day 10 – Customer Segmentation & Association Rule Mining
+
+This section introduces customer segmentation techniques and association rule mining for discovering patterns in transactional data.
+
+### 1. RFM Analysis Using K-Means
+
+**Dataset:** `Online+Retail(1).csv`
+
+**Topics Covered**
+
+- Understanding customer segmentation.
+- Introduction to RFM analysis.
+- Recency: measuring how recently a customer made a purchase.
+- Frequency: measuring how frequently a customer makes purchases.
+- Monetary: measuring how much a customer spends.
+- Preparing customer-level RFM features.
+- Applying K-Means clustering.
+- Exploring customer segments.
+
+**Notebook:** `Lab01-RFMAnalysisUsing-K-Means.ipynb`
+
+### 2. Apriori & Association Rule Mining
+
+**Dataset:** `Bakery.csv`
+
+**Topics Covered**
+
+- Understanding Association Rule Mining.
+- Introduction to the Apriori algorithm.
+- Frequent itemset mining.
+- Discovering relationships between items.
+- Generating association rules.
+- Understanding Market Basket Analysis.
+
+**Notebook:** `Lab03-Apriori&AssociationRule Mining.ipynb`
+
+### Additional Dataset
+
+- `HousingData(1).csv`
+
+**Note:** Day 10 is currently in progress. Additional practical notebooks and topics will be documented as they are added.
+
+---
+
 ## 🛠️ Technologies & Tools
 
 | Category                 | Technologies                     |
@@ -583,6 +627,7 @@ This section focuses on distance-based classification, discriminant analysis, un
 | Statistical Modeling     | Statsmodels                      |
 | Clustering               | K-Means, Hierarchical Clustering |
 | Dimensionality Reduction | PCA                              |
+| Association Rule Mining  | Apriori                          |
 | Notebook Environment     | Jupyter Notebook                 |
 | Version Control          | Git, GitHub                      |
 
@@ -639,13 +684,20 @@ Machine-Learning-Journey/
 │   ├── Lab03-KMeansClustering.ipynb
 │   ├── Lab04-HierarchicalClustering&Dendogram.ipynb
 │   └── Lab05-PCA.ipynb
+|   ├── KNNAlgorithmDataset.csv
+|   ├── LDA.csv
+|   ├── iris.csv
+|   ├── bankmarketing.csv
+|   └── newhousing.csv
 │
-└── datasets/
-    ├── KNNAlgorithmDataset.csv
-    ├── LDA.csv
-    ├── iris.csv
-    ├── bankmarketing.csv
-    └── newhousing.csv
+├── Day10/
+│   ├── Lab01-RFMAnalysisUsing-K-Means.ipynb
+│   ├── Lab03-Apriori&AssociationRule Mining.ipynb
+│   ├── Online+Retail(1).csv
+│   ├── Bakery.csv
+│   └── HousingData(1).csv
+
+
 ```
 
 ---
@@ -658,6 +710,7 @@ Machine-Learning-Journey/
 - [x] Day 06 – Data Preprocessing & Feature Transformation
 - [x] Day 08 – Decision Trees, Ensemble Learning & XGBoost
 - [x] Day 09 – KNN, LDA, QDA, Clustering & PCA
+- [ ] Day 10 – Customer Segmentation & Association Rule Mining
 - [ ] Advanced Feature Engineering
 - [ ] Model Optimization
 - [ ] Machine Learning Deployment
@@ -680,10 +733,29 @@ My learning approach focuses on:
 
 ---
 
-## 👨‍💻 About This Repository
+## 👨‍💻 About Me
 
-This repository represents my continuous learning and practical development in Machine Learning and Artificial Intelligence.
+**Aagman Tiwari**
 
-It serves as a record of my technical growth, experiments, implementations, and projects.
+Computer Science Student | Aspiring Machine Learning Engineer
+
+I am a Computer Science student specializing in Data Science, with a strong interest in Machine Learning, Artificial Intelligence, and Data Engineering.
+
+I enjoy learning new technologies, solving programming problems, and implementing concepts through practical projects. I am continuously working on strengthening my Python, Data Science, and Machine Learning skills.
+
+**Technical Interests**
+
+- Python Programming
+- Data Science and Analytics
+- Machine Learning
+- Artificial Intelligence
+- Data Engineering
+
+**Connect with me**
+
+- **GitHub:** [AagmanTiwari](https://github.com/AagmanTiwari)
+- **Machine Learning Journey:** [View Repository](https://github.com/AagmanTiwari/Machine-Learning-Journey)
+
+---
 
 **Learning consistently. Building practically. Growing towards Machine Learning Engineering.**
