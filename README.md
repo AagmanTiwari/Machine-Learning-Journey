@@ -37,6 +37,7 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 | Classification           | Logistic Regression, KNN, Decision Trees, QDA, LDA         |
 | Ensemble Learning        | Voting, Bagging, Boosting, XGBoost                         |
 | Unsupervised Learning    | K-Means, Hierarchical Clustering, Dimensionality Reduction |
+| Association Rule Mining  | Apriori, Frequent Itemsets, Association Rules              |
 | Advanced ML              | Model Optimization, Feature Engineering                    |
 | Deep Learning            | ANN, CNN, RNN, LSTM, GRU, YOLO                             |
 | Generative AI            | LLMs, Prompt Engineering, RAG, MCP, AI Agents              |
@@ -574,7 +575,7 @@ This section focuses on distance-based classification, discriminant analysis, un
 
 ## Day 10 – Customer Segmentation & Association Rule Mining
 
-This section introduces customer segmentation techniques and association rule mining for discovering patterns in transactional data.
+This section focuses on customer segmentation and discovering purchasing patterns from transactional data using association rule mining.
 
 ### 1. RFM Analysis Using K-Means
 
@@ -593,23 +594,54 @@ This section introduces customer segmentation techniques and association rule mi
 
 **Notebook:** `Lab01-RFMAnalysisUsing-K-Means.ipynb`
 
-### 2. Apriori & Association Rule Mining
+### 2. Apriori Algorithm – Basic Implementation
+
+**Data:** Sample transaction dataset created within the notebook.
+
+**Topics Covered**
+
+- Understanding the Market Basket Analysis problem.
+- Preparing transaction data.
+- Transaction encoding using `TransactionEncoder`.
+- Generating frequent itemsets using the Apriori algorithm.
+- Understanding minimum support.
+- Generating association rules.
+- Understanding support, confidence, and lift.
+- Sorting association rules by lift.
+- Visualizing association rules using a scatter plot.
+
+**Notebook:** `Lab03-Apriori&AssociationRule Mining.ipynb`
+
+### 3. Apriori – Bakery Transaction Analysis
 
 **Dataset:** `Bakery.csv`
 
 **Topics Covered**
 
-- Understanding Association Rule Mining.
-- Introduction to the Apriori algorithm.
-- Frequent itemset mining.
-- Discovering relationships between items.
-- Generating association rules.
-- Understanding Market Basket Analysis.
+- Loading and exploring transaction data using Pandas.
+- Inspecting dataset shape, columns, data types, and missing values.
+- Identifying unique transactions and items.
+- Grouping items by transaction.
+- Removing duplicate items within transactions.
+- Transaction encoding using `TransactionEncoder`.
+- Calculating individual item support.
+- Generating frequent itemsets using Apriori.
+- Sorting frequent itemsets by support.
+- Generating association rules using confidence.
+- Understanding support, confidence, and lift.
+- Filtering strong association rules using confidence and lift thresholds.
+- Visualizing frequent itemsets.
+- Visualizing association rules based on lift.
 
-**Notebook:** `Lab03-Apriori&AssociationRule Mining.ipynb`
+**Notebook:** `Lab04-Apriori&Association.ipynb`
 
-### Additional Dataset
+### Day 10 Files
 
+- `Lab01-RFMAnalysisUsing-K-Means.ipynb`
+- `Lab03-Apriori&AssociationRule Mining.ipynb`
+- `Lab04-Apriori&Association.ipynb`
+- `Online+Retail(1).csv`
+- `Bakery.csv`
 - `HousingData(1).csv`
 
 **Note:** Day 10 is currently in progress. Additional practical notebooks and topics will be documented as they are added.
@@ -627,7 +659,7 @@ This section introduces customer segmentation techniques and association rule mi
 | Statistical Modeling     | Statsmodels                      |
 | Clustering               | K-Means, Hierarchical Clustering |
 | Dimensionality Reduction | PCA                              |
-| Association Rule Mining  | Apriori                          |
+| Association Rule Mining  | Apriori, mlxtend                 |
 | Notebook Environment     | Jupyter Notebook                 |
 | Version Control          | Git, GitHub                      |
 
@@ -683,21 +715,20 @@ Machine-Learning-Journey/
 │   ├── Lab02-QDA.ipynb
 │   ├── Lab03-KMeansClustering.ipynb
 │   ├── Lab04-HierarchicalClustering&Dendogram.ipynb
-│   └── Lab05-PCA.ipynb
-|   ├── KNNAlgorithmDataset.csv
-|   ├── LDA.csv
-|   ├── iris.csv
-|   ├── bankmarketing.csv
-|   └── newhousing.csv
+│   ├── Lab05-PCA.ipynb
+│   ├── KNNAlgorithmDataset.csv
+│   ├── LDA.csv
+│   ├── iris.csv
+│   ├── bankmarketing.csv
+│   └── newhousing.csv
 │
-├── Day10/
-│   ├── Lab01-RFMAnalysisUsing-K-Means.ipynb
-│   ├── Lab03-Apriori&AssociationRule Mining.ipynb
-│   ├── Online+Retail(1).csv
-│   ├── Bakery.csv
-│   └── HousingData(1).csv
-
-
+└── Day10/
+    ├── Lab01-RFMAnalysisUsing-K-Means.ipynb
+    ├── Lab03-Apriori&AssociationRule Mining.ipynb
+    ├── Lab04-Apriori&Association.ipynb
+    ├── Online+Retail(1).csv
+    ├── Bakery.csv
+    └── HousingData(1).csv
 ```
 
 ---
@@ -710,7 +741,7 @@ Machine-Learning-Journey/
 - [x] Day 06 – Data Preprocessing & Feature Transformation
 - [x] Day 08 – Decision Trees, Ensemble Learning & XGBoost
 - [x] Day 09 – KNN, LDA, QDA, Clustering & PCA
-- [ ] Day 10 – Customer Segmentation & Association Rule Mining
+- [ ] Day 10 – Customer Segmentation & Association Rule Mining (In Progress)
 - [ ] Advanced Feature Engineering
 - [ ] Model Optimization
 - [ ] Machine Learning Deployment
