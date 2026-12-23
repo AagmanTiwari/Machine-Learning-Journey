@@ -17,6 +17,7 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 - Implement Machine Learning algorithms using Python libraries.
 - Understand model training, evaluation, and optimization.
 - Explore supervised and unsupervised learning techniques.
+- Understand similarity measures and time-series analysis.
 - Explore Deep Learning and Generative AI.
 - Develop end-to-end Machine Learning projects.
 
@@ -37,7 +38,9 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 | Classification           | Logistic Regression, KNN, Decision Trees, QDA, LDA         |
 | Ensemble Learning        | Voting, Bagging, Boosting, XGBoost                         |
 | Unsupervised Learning    | K-Means, Hierarchical Clustering, Dimensionality Reduction |
-| Association Rule Mining  | Apriori, Frequent Itemsets, Association Rules              |
+| Association Rule Mining  | Apriori, Support, Confidence, Lift                         |
+| Similarity Measures      | Cosine Similarity                                          |
+| Time Series Analysis     | Trend, Seasonality, Decomposition, Moving Average          |
 | Advanced ML              | Model Optimization, Feature Engineering                    |
 | Deep Learning            | ANN, CNN, RNN, LSTM, GRU, YOLO                             |
 | Generative AI            | LLMs, Prompt Engineering, RAG, MCP, AI Agents              |
@@ -573,9 +576,9 @@ This section focuses on distance-based classification, discriminant analysis, un
 
 ---
 
-## Day 10 – Customer Segmentation & Association Rule Mining
+## Day 10 – RFM Analysis, Clustering & Association Rule Mining
 
-This section focuses on customer segmentation and discovering purchasing patterns from transactional data using association rule mining.
+This section focuses on customer segmentation using RFM analysis and discovering relationships between items using Association Rule Mining.
 
 ### 1. RFM Analysis Using K-Means
 
@@ -583,55 +586,60 @@ This section focuses on customer segmentation and discovering purchasing pattern
 
 **Topics Covered**
 
-- Understanding customer segmentation.
-- Introduction to RFM analysis.
-- Recency: measuring how recently a customer made a purchase.
-- Frequency: measuring how frequently a customer makes purchases.
-- Monetary: measuring how much a customer spends.
-- Preparing customer-level RFM features.
+- Loading and exploring retail transaction data.
+- Understanding Recency, Frequency, and Monetary (RFM) analysis.
+- Preparing customer-level transaction data.
+- Calculating Recency, Frequency, and Monetary values.
+- Preparing RFM features for clustering.
 - Applying K-Means clustering.
-- Exploring customer segments.
+- Understanding customer segmentation.
+- Interpreting customer groups based on RFM characteristics.
 
 **Notebook:** `Lab01-RFMAnalysisUsing-K-Means.ipynb`
 
-### 2. Apriori Algorithm – Basic Implementation
+### 2. Apriori Algorithm & Association Rule Mining
 
-**Data:** Sample transaction dataset created within the notebook.
+**Dataset:** Sample transaction data created in the notebook.
 
 **Topics Covered**
 
-- Understanding the Market Basket Analysis problem.
+- Understanding Association Rule Mining.
+- Understanding the Apriori algorithm.
 - Preparing transaction data.
-- Transaction encoding using `TransactionEncoder`.
-- Generating frequent itemsets using the Apriori algorithm.
-- Understanding minimum support.
+- Encoding transactions using `TransactionEncoder`.
+- Generating frequent itemsets using Apriori.
+- Applying a minimum support threshold.
 - Generating association rules.
-- Understanding support, confidence, and lift.
-- Sorting association rules by lift.
-- Visualizing association rules using a scatter plot.
+- Understanding Support, Confidence, and Lift.
+- Sorting association rules by Lift.
+- Visualizing Support versus Confidence.
 
 **Notebook:** `Lab03-Apriori&AssociationRule Mining.ipynb`
 
-### 3. Apriori – Bakery Transaction Analysis
+### 3. Association Rule Mining on Bakery Dataset
 
 **Dataset:** `Bakery.csv`
 
 **Topics Covered**
 
-- Loading and exploring transaction data using Pandas.
-- Inspecting dataset shape, columns, data types, and missing values.
+- Loading and exploring bakery transaction data.
+- Checking dataset shape, columns, data types, and missing values.
 - Identifying unique transactions and items.
 - Grouping items by transaction.
 - Removing duplicate items within transactions.
-- Transaction encoding using `TransactionEncoder`.
+- Encoding transaction data using `TransactionEncoder`.
 - Calculating individual item support.
 - Generating frequent itemsets using Apriori.
-- Sorting frequent itemsets by support.
-- Generating association rules using confidence.
-- Understanding support, confidence, and lift.
-- Filtering strong association rules using confidence and lift thresholds.
-- Visualizing frequent itemsets.
-- Visualizing association rules based on lift.
+- Generating association rules using confidence thresholds.
+- Extracting antecedents and consequents.
+- Analyzing Support, Confidence, and Lift.
+- Filtering strong association rules.
+- Visualizing frequent itemsets and association rules.
+
+**Strong Rule Filtering**
+
+- Confidence >= 0.5
+- Lift > 1
 
 **Notebook:** `Lab04-Apriori&Association.ipynb`
 
@@ -644,7 +652,102 @@ This section focuses on customer segmentation and discovering purchasing pattern
 - `Bakery.csv`
 - `HousingData(1).csv`
 
-**Note:** Day 10 is currently in progress. Additional practical notebooks and topics will be documented as they are added.
+### Libraries Used
+
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Mlxtend
+
+---
+
+## Day 11 – Cosine Similarity & Time Series Analysis
+
+This section focuses on similarity measurement, time-series preprocessing, trend analysis, seasonal decomposition, and Moving Average techniques.
+
+### 1. Cosine Similarity
+
+**Topics Covered**
+
+- Understanding vector similarity.
+- Understanding the angle between two vectors.
+- Calculating the dot product.
+- Calculating vector magnitudes.
+- Implementing Cosine Similarity using a user-defined Python function.
+- Handling zero-magnitude vectors.
+- Understanding similarity scores.
+
+**Formula**
+
+\[
+\text{Cosine Similarity}(A,B)=
+\frac{A\cdot B}{||A||\times||B||}
+\]
+
+**Notebook:** `Lab01-CosineSimilarity.ipynb`
+
+### 2. Time Series Analysis
+
+**Dataset:** `dataTimeSeries.csv`
+
+**Topics Covered**
+
+- Understanding time-series data.
+- Reading time-series data using Pandas.
+- Converting date columns into datetime format.
+- Converting temperature columns into numeric values.
+- Handling invalid values using `errors="coerce"`.
+- Setting dates as the DataFrame index.
+- Detecting missing values.
+- Handling missing observations using linear interpolation.
+- Visualizing time-series data using Matplotlib.
+- Seasonal decomposition using an additive model.
+- Understanding trend, seasonal, and residual components.
+- Calculating rolling averages.
+- Identifying linear trends using Linear Regression.
+- Evaluating trend estimation using the R² score.
+
+**Notebook:** `Lab02-TimeSeriesAnalysis.ipynb`
+
+### 3. Moving Average
+
+**Topics Covered**
+
+- Understanding the Moving Average technique.
+- Smoothing fluctuations in time-series observations.
+- Implementing Moving Average manually using nested loops.
+- Calculating averages for consecutive observations.
+- Comparing different window sizes.
+- Experimenting with window sizes of 3, 5, and 7.
+- Understanding how window size affects smoothing.
+
+**Notebook:** `Lab03-MovingAverage.ipynb`
+
+### Day 11 Files
+
+- `Lab01-CosineSimilarity.ipynb`
+- `Lab02-TimeSeriesAnalysis.ipynb`
+- `Lab03-MovingAverage.ipynb`
+- `dataTimeSeries.csv`
+
+### Libraries Used
+
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- Statsmodels
+
+### Key Learning Outcomes
+
+- Implemented Cosine Similarity from scratch.
+- Learned time-series data preprocessing.
+- Practiced handling missing and invalid numerical observations.
+- Explored seasonal decomposition.
+- Applied rolling averages and trend analysis.
+- Implemented Moving Average manually using Python loops.
 
 ---
 
@@ -657,10 +760,12 @@ This section focuses on customer segmentation and discovering purchasing pattern
 | Visualization            | Matplotlib, Seaborn              |
 | Machine Learning         | Scikit-learn, XGBoost            |
 | Statistical Modeling     | Statsmodels                      |
+| Association Rule Mining  | Mlxtend, Apriori                 |
 | Clustering               | K-Means, Hierarchical Clustering |
 | Dimensionality Reduction | PCA                              |
-| Association Rule Mining  | Apriori, mlxtend                 |
+| Time Series Analysis     | Pandas, Statsmodels              |
 | Notebook Environment     | Jupyter Notebook                 |
+| Development Environment  | VS Code                          |
 | Version Control          | Git, GitHub                      |
 
 ---
@@ -715,20 +820,28 @@ Machine-Learning-Journey/
 │   ├── Lab02-QDA.ipynb
 │   ├── Lab03-KMeansClustering.ipynb
 │   ├── Lab04-HierarchicalClustering&Dendogram.ipynb
-│   ├── Lab05-PCA.ipynb
+│   └── Lab05-PCA.ipynb
+│
+├── datasets/
 │   ├── KNNAlgorithmDataset.csv
 │   ├── LDA.csv
 │   ├── iris.csv
 │   ├── bankmarketing.csv
 │   └── newhousing.csv
 │
-└── Day10/
-    ├── Lab01-RFMAnalysisUsing-K-Means.ipynb
-    ├── Lab03-Apriori&AssociationRule Mining.ipynb
-    ├── Lab04-Apriori&Association.ipynb
-    ├── Online+Retail(1).csv
-    ├── Bakery.csv
-    └── HousingData(1).csv
+├── Day10/
+│   ├── Lab01-RFMAnalysisUsing-K-Means.ipynb
+│   ├── Lab03-Apriori&AssociationRule Mining.ipynb
+│   ├── Lab04-Apriori&Association.ipynb
+│   ├── Online+Retail(1).csv
+│   ├── Bakery.csv
+│   └── HousingData(1).csv
+│
+└── Day11/
+    ├── Lab01-CosineSimilarity.ipynb
+    ├── Lab02-TimeSeriesAnalysis.ipynb
+    ├── Lab03-MovingAverage.ipynb
+    └── dataTimeSeries.csv
 ```
 
 ---
@@ -741,7 +854,8 @@ Machine-Learning-Journey/
 - [x] Day 06 – Data Preprocessing & Feature Transformation
 - [x] Day 08 – Decision Trees, Ensemble Learning & XGBoost
 - [x] Day 09 – KNN, LDA, QDA, Clustering & PCA
-- [ ] Day 10 – Customer Segmentation & Association Rule Mining (In Progress)
+- [x] Day 10 – RFM Analysis & Association Rule Mining
+- [x] Day 11 – Cosine Similarity & Time Series Analysis
 - [ ] Advanced Feature Engineering
 - [ ] Model Optimization
 - [ ] Machine Learning Deployment
@@ -761,6 +875,7 @@ My learning approach focuses on:
 4. Analyzing model performance and evaluation metrics.
 5. Identifying errors, debugging, and improving implementations.
 6. Documenting progress through meaningful GitHub commits.
+7. Building practical projects to strengthen implementation skills.
 
 ---
 
@@ -768,24 +883,31 @@ My learning approach focuses on:
 
 **Aagman Tiwari**
 
-Computer Science Student | Aspiring Machine Learning Engineer
-
-I am a Computer Science student specializing in Data Science, with a strong interest in Machine Learning, Artificial Intelligence, and Data Engineering.
-
-I enjoy learning new technologies, solving programming problems, and implementing concepts through practical projects. I am continuously working on strengthening my Python, Data Science, and Machine Learning skills.
+Computer Science student focused on Data Science, Machine Learning, and Artificial Intelligence.
 
 **Technical Interests**
 
 - Python Programming
-- Data Science and Analytics
+- Data Analysis
 - Machine Learning
-- Artificial Intelligence
-- Data Engineering
+- Statistical Modeling
+- Data Science
+- Deep Learning
+- Generative AI
 
-**Connect with me**
+**Skills & Tools**
 
-- **GitHub:** [AagmanTiwari](https://github.com/AagmanTiwari)
-- **Machine Learning Journey:** [View Repository](https://github.com/AagmanTiwari/Machine-Learning-Journey)
+- Python
+- SQL
+- NumPy and Pandas
+- Matplotlib and Seaborn
+- Scikit-learn
+- XGBoost
+- Git and GitHub
+- Jupyter Notebook
+
+**GitHub Repository:**  
+[Machine Learning Journey](https://github.com/AagmanTiwari/Machine-Learning-Journey)
 
 ---
 
