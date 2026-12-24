@@ -18,32 +18,34 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 - Understand model training, evaluation, and optimization.
 - Explore supervised and unsupervised learning techniques.
 - Understand similarity measures and time-series analysis.
-- Explore Deep Learning and Generative AI.
+- Learn Artificial Neural Networks and Deep Learning fundamentals.
+- Implement neural networks using NumPy and TensorFlow/Keras.
+- Explore image processing and computer vision.
 - Develop end-to-end Machine Learning projects.
 
 ---
 
 ## 📚 Learning Roadmap
 
-| Domain                   | Topics                                                     |
-| ------------------------ | ---------------------------------------------------------- |
-| Python Programming       | Core Python, Data Structures, Functions, Modules           |
-| Mathematics & Statistics | Linear Algebra, Probability, Statistics                    |
-| Data Analysis            | NumPy, Pandas, Data Cleaning, EDA                          |
-| Data Preprocessing       | Missing Values, Outliers, Encoding, Scaling                |
-| Feature Engineering      | Feature Selection, Transformation, Correlation             |
-| Regression               | Simple, Multiple, Polynomial Regression                    |
-| Regularization           | Ridge, Lasso, Elastic Net                                  |
-| Model Evaluation         | MAE, MSE, RMSE, R² Score                                   |
-| Classification           | Logistic Regression, KNN, Decision Trees, QDA, LDA         |
-| Ensemble Learning        | Voting, Bagging, Boosting, XGBoost                         |
-| Unsupervised Learning    | K-Means, Hierarchical Clustering, Dimensionality Reduction |
-| Association Rule Mining  | Apriori, Support, Confidence, Lift                         |
-| Similarity Measures      | Cosine Similarity                                          |
-| Time Series Analysis     | Trend, Seasonality, Decomposition, Moving Average          |
-| Advanced ML              | Model Optimization, Feature Engineering                    |
-| Deep Learning            | ANN, CNN, RNN, LSTM, GRU, YOLO                             |
-| Generative AI            | LLMs, Prompt Engineering, RAG, MCP, AI Agents              |
+| Domain | Topics |
+|---|---|
+| Python Programming | Core Python, Data Structures, Functions, Modules |
+| Mathematics & Statistics | Linear Algebra, Probability, Statistics |
+| Data Analysis | NumPy, Pandas, Data Cleaning, EDA |
+| Data Preprocessing | Missing Values, Outliers, Encoding, Scaling |
+| Feature Engineering | Feature Selection, Transformation, Correlation |
+| Regression | Simple, Multiple, Polynomial Regression |
+| Regularization | Ridge, Lasso, Elastic Net |
+| Model Evaluation | MAE, MSE, RMSE, R² Score |
+| Classification | Logistic Regression, KNN, Decision Trees, QDA, LDA |
+| Ensemble Learning | Voting, Bagging, Boosting, XGBoost |
+| Unsupervised Learning | K-Means, Hierarchical Clustering, Dimensionality Reduction |
+| Association Rule Mining | Apriori, Support, Confidence, Lift |
+| Similarity Measures | Cosine Similarity |
+| Time Series Analysis | Trend, Seasonality, Decomposition, Moving Average |
+| Deep Learning | Perceptron, ANN, MLP, Forward Propagation, Backpropagation |
+| Computer Vision | Image Processing, Grayscale Conversion, CNN |
+| Generative AI | LLMs, Prompt Engineering, RAG, MCP, AI Agents |
 
 ---
 
@@ -179,12 +181,12 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 
 ### Practical Labs
 
-| Notebook                                              | Implementation                                      |
-| ----------------------------------------------------- | --------------------------------------------------- |
-| `Lab-01.ipynb`                                        | Variance Inflation Factor (VIF)                     |
-| `Lab-02.ipynb`                                        | Regression data visualization                       |
-| `Lab-03.ipynb`                                        | Linear Regression, Ridge, Lasso and Elastic Net     |
-| `Lab-04.ipynb`                                        | Advertising dataset EDA and model building          |
+| Notebook | Implementation |
+|---|---|
+| `Lab-01.ipynb` | Variance Inflation Factor (VIF) |
+| `Lab-02.ipynb` | Regression data visualization |
+| `Lab-03.ipynb` | Linear Regression, Ridge, Lasso and Elastic Net |
+| `Lab-04.ipynb` | Advertising dataset EDA and model building |
 | `Multiple-Linear-Regression-Housing-Case-Study.ipynb` | Multiple Linear Regression and statistical analysis |
 
 ---
@@ -293,8 +295,6 @@ This section focuses on classification algorithms, decision tree optimization, e
 
 ### 2. Voting Classifier
 
-Implemented ensemble classification by combining multiple individual classifiers.
-
 **Models Used**
 
 - Logistic Regression
@@ -319,10 +319,6 @@ Implemented ensemble classification by combining multiple individual classifiers
 
 ### 3. Bagging – Bootstrap Aggregating
 
-Implemented Bagging Classification using Decision Trees.
-
-**Topics Covered**
-
 - Understanding Bootstrap Aggregating.
 - Generating synthetic classification data using `make_moons()`.
 - Using Decision Tree as a base estimator.
@@ -334,10 +330,6 @@ Implemented Bagging Classification using Decision Trees.
 **Notebook:** `Lab02-BaggingEnsemble.ipynb`
 
 ### 4. Boosting – AdaBoost
-
-Implemented Adaptive Boosting for classification.
-
-**Topics Covered**
 
 - Understanding Boosting.
 - Understanding weak learners.
@@ -351,11 +343,7 @@ Implemented Adaptive Boosting for classification.
 
 ### 5. XGBoost Regression
 
-Implemented Extreme Gradient Boosting for a regression problem.
-
 **Dataset:** Diabetes Dataset from Scikit-learn.
-
-**Topics Covered**
 
 - Understanding XGBoost Regression.
 - Loading the Diabetes dataset.
@@ -382,11 +370,7 @@ Implemented Extreme Gradient Boosting for a regression problem.
 
 ### 6. XGBoost Classification
 
-Implemented Extreme Gradient Boosting for a classification problem.
-
 **Dataset:** Breast Cancer Wisconsin Dataset.
-
-**Topics Covered**
 
 - Loading the Breast Cancer dataset.
 - Feature and target separation.
@@ -427,8 +411,6 @@ This section focuses on distance-based classification, discriminant analysis, un
 
 **Dataset:** Breast Cancer Wisconsin Dataset
 
-**Topics Covered**
-
 - Understanding the K-Nearest Neighbors algorithm.
 - Feature and target selection.
 - Removing unnecessary ID and unnamed columns.
@@ -448,8 +430,6 @@ This section focuses on distance-based classification, discriminant analysis, un
 
 **Dataset:** T-shirt Size Dataset
 
-**Topics Covered**
-
 - Understanding Linear Discriminant Analysis.
 - Working with height and weight features.
 - Preparing training and testing data.
@@ -462,8 +442,6 @@ This section focuses on distance-based classification, discriminant analysis, un
 ### 3. Quadratic Discriminant Analysis (QDA)
 
 **Dataset:** Iris Dataset
-
-**Topics Covered**
 
 - Understanding Quadratic Discriminant Analysis.
 - Exploratory Data Analysis.
@@ -481,8 +459,6 @@ This section focuses on distance-based classification, discriminant analysis, un
 ### 4. K-Means Clustering
 
 **Dataset:** Bank Marketing Dataset
-
-**Topics Covered**
 
 - Understanding unsupervised learning.
 - Preparing numerical features.
@@ -503,8 +479,6 @@ This section focuses on distance-based classification, discriminant analysis, un
 
 **Dataset:** Bank Marketing Dataset
 
-**Topics Covered**
-
 - Understanding hierarchical clustering.
 - Preparing and scaling numerical features.
 - Sampling data for clustering.
@@ -521,8 +495,6 @@ This section focuses on distance-based classification, discriminant analysis, un
 ### 6. Principal Component Analysis (PCA) with Linear Regression
 
 **Dataset:** `newhousing.csv`
-
-**Topics Covered**
 
 - Understanding dimensionality reduction using PCA.
 - Loading and exploring the housing dataset.
@@ -551,8 +523,6 @@ This section focuses on distance-based classification, discriminant analysis, un
 - PCA Components: 12
 - Explained Variance Retention: 95%
 
-**Conclusion:** PCA reduced the feature dimensionality from 15 to 12 components while retaining 95% of the variance. However, the Linear Regression model without PCA achieved a slightly higher R² score in this experiment.
-
 **Notebook:** `Lab05-PCA.ipynb`
 
 ### Day 09 Files
@@ -571,8 +541,6 @@ This section focuses on distance-based classification, discriminant analysis, un
 - `iris.csv`
 - `bankmarketing.csv`
 - `newhousing.csv`
-
-**Note:** The reported scores are results from the specific notebook experiments and test splits. They should not be interpreted as guaranteed performance on unseen datasets.
 
 ---
 
@@ -740,33 +708,179 @@ This section focuses on similarity measurement, time-series preprocessing, trend
 - Scikit-learn
 - Statsmodels
 
+---
+
+# Deep Learning & Computer Vision
+
+## Day 12 – Perceptron, Multi-Layer Perceptron & Image Processing
+
+This section introduces the fundamentals of Artificial Neural Networks, starting with a Single-Layer Perceptron and progressing towards Multi-Layer Perceptrons using NumPy and TensorFlow/Keras. It also explores basic image processing through grayscale conversion.
+
+### 1. Single-Layer Perceptron (SLP) Using NumPy
+
+**Dataset:** AND Logic Gate
+
+**Topics Covered**
+
+- Understanding the Perceptron model.
+- Understanding input features, weights, and bias.
+- Initializing weights and bias.
+- Calculating the weighted sum using the dot product.
+- Understanding the step activation function.
+- Calculating prediction errors.
+- Updating weights and bias using the Perceptron learning rule.
+- Understanding learning rate and epochs.
+- Training the Perceptron model.
+- Checking predictions after training.
+- Understanding the limitations of a Single-Layer Perceptron.
+
+**Implementation Details**
+
+- Implemented the Perceptron algorithm using NumPy.
+- Used the AND logic gate as a simple binary classification problem.
+- Trained the model using iterative weight and bias updates.
+
+**Notebook:** `Lab01-SLP.ipynb`
+
+### 2. Multi-Layer Perceptron (MLP) Using NumPy
+
+**Dataset:** XOR Logic Gate
+
+**Topics Covered**
+
+- Understanding Artificial Neural Networks.
+- Understanding input, hidden, and output layers.
+- Understanding weights and biases in multiple layers.
+- Implementing a hidden layer.
+- Implementing an output layer.
+- Understanding forward propagation.
+- Matrix multiplication using NumPy.
+- Applying activation functions.
+- Generating predictions through multiple neural network layers.
+- Understanding how hidden layers help model non-linear relationships.
+
+**Implementation Details**
+
+- Created a Multi-Layer Perceptron using NumPy.
+- Used the XOR dataset to demonstrate a non-linearly separable problem.
+- Implemented hidden-layer and output-layer calculations manually.
+- Used predefined weights and biases to demonstrate forward propagation.
+
+**Notebook:** `Lab02-MLP.ipynb`
+
+### 3. Multi-Layer Perceptron Using TensorFlow/Keras
+
+**Dataset:** XOR Logic Gate
+
+**Topics Covered**
+
+- Introduction to TensorFlow.
+- Understanding Keras as a high-level Deep Learning API.
+- Creating neural networks using `Sequential`.
+- Defining layers using `Dense`.
+- Specifying input dimensions using `Input`.
+- Understanding ReLU activation.
+- Understanding Sigmoid activation.
+- Compiling a neural network model.
+- Understanding the Adam optimizer.
+- Understanding Binary Cross-Entropy loss.
+- Training the neural network using `model.fit()`.
+- Inspecting model architecture using `model.summary()`.
+- Monitoring training loss.
+- Generating predictions using `model.predict()`.
+- Converting predicted probabilities into binary classes.
+- Evaluating model performance using `model.evaluate()`.
+
+**Model Architecture**
+
+- Input Layer: 2 features.
+- Hidden Layer: 8 neurons with ReLU activation.
+- Output Layer: 1 neuron with Sigmoid activation.
+
+**Implementation Details**
+
+- Built an MLP using TensorFlow/Keras.
+- Trained the model on the XOR dataset.
+- Used the Adam optimizer and Binary Cross-Entropy loss.
+- Examined predictions, loss, and accuracy.
+
+**Notebook:** `Lab03-MLP-Tenserflow.ipynb`
+
+### 4. Color Image to Grayscale Image Conversion
+
+**Practical:** Read a Color JPEG Image and Convert It into Grayscale Using Python.
+
+**Topics Covered**
+
+- Introduction to image processing.
+- Reading images using OpenCV.
+- Understanding image dimensions.
+- Understanding image channels.
+- Working with BGR and RGB color formats.
+- Converting color images into grayscale.
+- Understanding `cv2.cvtColor()`.
+- Using `cv2.COLOR_BGR2GRAY`.
+- Displaying images using Matplotlib.
+- Saving processed images using `cv2.imwrite()`.
+
+**Implementation Details**
+
+- Loaded a color image using OpenCV.
+- Inspected image height, width, and color channels.
+- Converted the BGR image into grayscale.
+- Displayed the original and grayscale images side by side.
+- Saved the grayscale output image.
+
+**Notebook:** `Lab04-ImageToGreyscaleImage.ipynb`
+
+### Day 12 Files
+
+- `Lab01-SLP.ipynb`
+- `Lab02-MLP.ipynb`
+- `Lab03-MLP-Tenserflow.ipynb`
+- `Lab04-ImageToGreyscaleImage.ipynb`
+
+### Libraries & Frameworks Used
+
+- Python
+- NumPy
+- TensorFlow
+- Keras
+- OpenCV
+- Matplotlib
+
 ### Key Learning Outcomes
 
-- Implemented Cosine Similarity from scratch.
-- Learned time-series data preprocessing.
-- Practiced handling missing and invalid numerical observations.
-- Explored seasonal decomposition.
-- Applied rolling averages and trend analysis.
-- Implemented Moving Average manually using Python loops.
+- Implemented a Single-Layer Perceptron using NumPy.
+- Understood how weights and bias are updated during Perceptron training.
+- Implemented a Multi-Layer Perceptron using NumPy.
+- Explored forward propagation through hidden and output layers.
+- Built and trained an MLP using TensorFlow/Keras.
+- Understood neural network layers, activation functions, optimizers, and loss functions.
+- Performed basic image processing using OpenCV.
+- Converted a color image into grayscale and visualized the result.
 
 ---
 
 ## 🛠️ Technologies & Tools
 
-| Category                 | Technologies                     |
-| ------------------------ | -------------------------------- |
-| Programming              | Python                           |
-| Data Manipulation        | NumPy, Pandas                    |
-| Visualization            | Matplotlib, Seaborn              |
-| Machine Learning         | Scikit-learn, XGBoost            |
-| Statistical Modeling     | Statsmodels                      |
-| Association Rule Mining  | Mlxtend, Apriori                 |
-| Clustering               | K-Means, Hierarchical Clustering |
-| Dimensionality Reduction | PCA                              |
-| Time Series Analysis     | Pandas, Statsmodels              |
-| Notebook Environment     | Jupyter Notebook                 |
-| Development Environment  | VS Code                          |
-| Version Control          | Git, GitHub                      |
+| Category | Technologies |
+|---|---|
+| Programming | Python |
+| Data Manipulation | NumPy, Pandas |
+| Visualization | Matplotlib, Seaborn |
+| Machine Learning | Scikit-learn, XGBoost |
+| Statistical Modeling | Statsmodels |
+| Association Rule Mining | Mlxtend, Apriori |
+| Clustering | K-Means, Hierarchical Clustering |
+| Dimensionality Reduction | PCA |
+| Time Series Analysis | Pandas, Statsmodels |
+| Deep Learning | TensorFlow, Keras |
+| Neural Networks | Perceptron, MLP |
+| Computer Vision | OpenCV |
+| Notebook Environment | Jupyter Notebook |
+| Development Environment | VS Code |
+| Version Control | Git, GitHub |
 
 ---
 
@@ -837,11 +951,17 @@ Machine-Learning-Journey/
 │   ├── Bakery.csv
 │   └── HousingData(1).csv
 │
-└── Day11/
-    ├── Lab01-CosineSimilarity.ipynb
-    ├── Lab02-TimeSeriesAnalysis.ipynb
-    ├── Lab03-MovingAverage.ipynb
-    └── dataTimeSeries.csv
+├── Day11/
+│   ├── Lab01-CosineSimilarity.ipynb
+│   ├── Lab02-TimeSeriesAnalysis.ipynb
+│   ├── Lab03-MovingAverage.ipynb
+│   └── dataTimeSeries.csv
+│
+└── Day12/
+    ├── Lab01-SLP.ipynb
+    ├── Lab02-MLP.ipynb
+    ├── Lab03-MLP-Tenserflow.ipynb
+    └── Lab04-ImageToGreyscaleImage.ipynb
 ```
 
 ---
@@ -856,10 +976,14 @@ Machine-Learning-Journey/
 - [x] Day 09 – KNN, LDA, QDA, Clustering & PCA
 - [x] Day 10 – RFM Analysis & Association Rule Mining
 - [x] Day 11 – Cosine Similarity & Time Series Analysis
+- [x] Day 12 – Perceptron, MLP & Image Processing
+- [ ] Forward and Backward Propagation
+- [ ] Advanced Neural Network Architectures
+- [ ] CNN and Image Classification
+- [ ] RNN, LSTM and GRU
 - [ ] Advanced Feature Engineering
 - [ ] Model Optimization
 - [ ] Machine Learning Deployment
-- [ ] Deep Learning
 - [ ] Generative AI
 - [ ] End-to-End Machine Learning Projects
 
@@ -885,7 +1009,7 @@ My learning approach focuses on:
 
 Computer Science student focused on Data Science, Machine Learning, and Artificial Intelligence.
 
-**Technical Interests**
+### Technical Interests
 
 - Python Programming
 - Data Analysis
@@ -893,9 +1017,10 @@ Computer Science student focused on Data Science, Machine Learning, and Artifici
 - Statistical Modeling
 - Data Science
 - Deep Learning
+- Computer Vision
 - Generative AI
 
-**Skills & Tools**
+### Skills & Tools
 
 - Python
 - SQL
@@ -903,6 +1028,8 @@ Computer Science student focused on Data Science, Machine Learning, and Artifici
 - Matplotlib and Seaborn
 - Scikit-learn
 - XGBoost
+- TensorFlow and Keras
+- OpenCV
 - Git and GitHub
 - Jupyter Notebook
 
