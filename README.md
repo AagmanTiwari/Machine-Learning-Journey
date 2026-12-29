@@ -21,31 +21,38 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 - Learn Artificial Neural Networks and Deep Learning fundamentals.
 - Implement neural networks using NumPy, TensorFlow/Keras, and PyTorch.
 - Explore image processing and computer vision.
-- Develop end-to-end Machine Learning projects.
+- Understand Generative AI, NLP, Transformers, and LLMs.
+- Learn Retrieval-Augmented Generation and vector databases.
+- Develop end-to-end Machine Learning and Generative AI projects.
 
 ---
 
 ## 📚 Learning Roadmap
 
-| Domain                   | Topics                                                          |
-| ------------------------ | --------------------------------------------------------------- |
-| Python Programming       | Core Python, Data Structures, Functions, Modules                |
-| Mathematics & Statistics | Linear Algebra, Probability, Statistics                         |
-| Data Analysis            | NumPy, Pandas, Data Cleaning, EDA                               |
-| Data Preprocessing       | Missing Values, Outliers, Encoding, Scaling                     |
-| Feature Engineering      | Feature Selection, Transformation, Correlation                  |
-| Regression               | Simple, Multiple, Polynomial Regression                         |
-| Regularization           | Ridge, Lasso, Elastic Net                                       |
-| Model Evaluation         | MAE, MSE, RMSE, R² Score                                        |
-| Classification           | Logistic Regression, KNN, Decision Trees, QDA, LDA              |
-| Ensemble Learning        | Voting, Bagging, Boosting, XGBoost                              |
-| Unsupervised Learning    | K-Means, Hierarchical Clustering, Dimensionality Reduction      |
-| Association Rule Mining  | Apriori, Support, Confidence, Lift                              |
-| Similarity Measures      | Cosine Similarity                                               |
-| Time Series Analysis     | Trend, Seasonality, Decomposition, Moving Average               |
-| Deep Learning            | Perceptron, ANN, MLP, CNN, Forward Propagation, Backpropagation |
-| Computer Vision          | Image Processing, Grayscale Conversion, Image Classification    |
-| Generative AI            | LLMs, Prompt Engineering, RAG, MCP, AI Agents                   |
+| Domain                   | Topics                                                       |
+| ------------------------ | ------------------------------------------------------------ |
+| Python Programming       | Core Python, Data Structures, Functions, Modules             |
+| Mathematics & Statistics | Linear Algebra, Probability, Statistics                      |
+| Data Analysis            | NumPy, Pandas, Data Cleaning, EDA                            |
+| Data Preprocessing       | Missing Values, Outliers, Encoding, Scaling                  |
+| Feature Engineering      | Feature Selection, Transformation, Correlation               |
+| Regression               | Simple, Multiple, Polynomial Regression                      |
+| Regularization           | Ridge, Lasso, Elastic Net                                    |
+| Model Evaluation         | MAE, MSE, RMSE, R² Score                                     |
+| Classification           | Logistic Regression, KNN, Decision Trees, QDA, LDA           |
+| Ensemble Learning        | Voting, Bagging, Boosting, XGBoost                           |
+| Unsupervised Learning    | K-Means, Hierarchical Clustering, PCA                        |
+| Association Rule Mining  | Apriori, Support, Confidence, Lift                           |
+| Similarity Measures      | Cosine Similarity                                            |
+| Time Series Analysis     | Trend, Seasonality, Decomposition, Moving Average            |
+| Deep Learning            | Perceptron, ANN, MLP, CNN, Backpropagation                   |
+| Computer Vision          | Image Processing, Grayscale Conversion, Image Classification |
+| Generative AI            | GANs, VAEs, Diffusion Models, LLMs                           |
+| NLP                      | Tokenization, TF-IDF, Word2Vec, BERT                         |
+| Transformers             | Attention, Self-Attention, Multi-Head Attention              |
+| LLM Engineering          | Fine-Tuning, LoRA, QLoRA, RAG                                |
+| Vector Search            | Embeddings, Vector Databases, Semantic Search                |
+| Responsible AI           | Hallucinations, Bias, Safety, Evaluation                     |
 
 ---
 
@@ -751,17 +758,17 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 
 ## Day 13 – Convolutional Neural Network (CNN) Using PyTorch
 
-This section introduces Convolutional Neural Networks using PyTorch by implementing a handwritten digit classification model on the MNIST dataset.
+This day focuses on implementing a Convolutional Neural Network using PyTorch for handwritten digit classification.
 
 ### 1. MNIST Handwritten Digit Classification Using CNN
 
 **Dataset:** MNIST Handwritten Digits Dataset
 
-**Objective:** Build a Convolutional Neural Network that recognizes handwritten digits from 0 to 9.
+**Objective:** Build a CNN that recognizes handwritten digits from 0 to 9.
 
 ### Topics Covered
 
-**1. PyTorch Fundamentals**
+**PyTorch Fundamentals**
 
 - Introduction to PyTorch.
 - Importing PyTorch and Torchvision.
@@ -769,9 +776,9 @@ This section introduces Convolutional Neural Networks using PyTorch by implement
 - Selecting the computation device.
 - Using CPU, CUDA GPU, and Apple MPS when available.
 
-**2. Dataset Loading and Preprocessing**
+**Dataset Loading and Preprocessing**
 
-- Loading the MNIST dataset using `torchvision.datasets.MNIST`.
+- Loading MNIST using `torchvision.datasets.MNIST`.
 - Downloading training and testing datasets.
 - Converting images into tensors using `transforms.ToTensor()`.
 - Understanding image dimensions and labels.
@@ -779,10 +786,10 @@ This section introduces Convolutional Neural Networks using PyTorch by implement
 - Shuffling training data.
 - Visualizing sample handwritten digit images.
 
-**3. CNN Architecture**
+**CNN Architecture**
 
 - Understanding Convolutional Neural Networks.
-- Understanding input channels and output channels.
+- Understanding input and output channels.
 - Implementing convolutional layers using `nn.Conv2d`.
 - Applying ReLU activation.
 - Reducing spatial dimensions using `nn.MaxPool2d`.
@@ -807,7 +814,7 @@ This section introduces Convolutional Neural Networks using PyTorch by implement
 | Dropout           | Dropout probability 0.5                              |
 | Output Layer      | 128 → 10 classes                                     |
 
-**4. Model Training**
+**Model Training**
 
 - Defining a custom CNN class using `nn.Module`.
 - Initializing model parameters.
@@ -822,7 +829,7 @@ This section introduces Convolutional Neural Networks using PyTorch by implement
 - Resetting gradients using `optimizer.zero_grad()`.
 - Training the model over multiple epochs.
 
-**5. Model Evaluation**
+**Model Evaluation**
 
 - Switching to evaluation mode using `model.eval()`.
 - Disabling gradient calculations using `torch.no_grad()`.
@@ -831,14 +838,14 @@ This section introduces Convolutional Neural Networks using PyTorch by implement
 - Calculating test accuracy.
 - Comparing predicted and actual labels.
 
-**6. Visualization and Prediction**
+**Visualization and Prediction**
 
 - Plotting training loss.
 - Plotting training accuracy.
 - Predicting unseen handwritten digit images.
 - Visualizing predicted and actual labels.
 
-**7. Model Saving**
+**Model Saving**
 
 - Saving trained model parameters using `torch.save()`.
 - Understanding the purpose of saving a model's `state_dict`.
@@ -880,6 +887,333 @@ This section introduces Convolutional Neural Networks using PyTorch by implement
 
 ---
 
+## Day 14 – Generative AI Concepts & LLM Fundamentals
+
+This day focuses on the foundations of Generative AI, Natural Language Processing, Transformer architecture, Large Language Models, and modern LLM application techniques.
+
+The objective is to build conceptual understanding of Generative AI and prepare for technical interviews and practical implementations.
+
+### 1. Discriminative vs Generative Models
+
+- Understanding discriminative modelling.
+- Understanding generative modelling.
+- Conditional probability: P(y|x).
+- Understanding data distributions: P(x) and P(x,y).
+- Difference between prediction and content generation.
+- Real-world applications of both approaches.
+
+**Applications**
+
+- Spam classification.
+- Fraud detection.
+- Image classification.
+- Text and image generation.
+- Synthetic data generation.
+
+### 2. Generative AI & Generative Modelling
+
+- Introduction to Generative AI.
+- Understanding generative modelling.
+- Learning patterns and distributions from training data.
+- Generating new content using prompts and conditioning.
+- Introduction to generative model families:
+  - Autoencoders.
+  - Variational Autoencoders (VAE).
+  - Generative Adversarial Networks (GAN).
+  - Diffusion Models.
+  - Transformer-based models.
+
+**Applications**
+
+- Text generation.
+- Image generation.
+- Audio and video generation.
+- Code generation.
+- Content creation.
+- Synthetic data generation.
+
+### 3. Natural Language Processing (NLP)
+
+- Introduction to Natural Language Processing.
+- Understanding how machines process human language.
+- Evolution of NLP techniques.
+- Bag of Words (BoW).
+- TF-IDF.
+- Co-occurrence Matrix.
+- Word2Vec.
+- Continuous Bag of Words (CBOW).
+- Skip-gram.
+- ELMo.
+- Contextual word representations.
+- Transformer-based NLP.
+
+### 4. Text Preprocessing & Representation
+
+**Text Preprocessing**
+
+- Noise removal.
+- Text normalization.
+- Lowercasing.
+- Tokenization.
+- Vocabulary building.
+- Text vectorization.
+
+**Stemming and Lemmatization**
+
+- Understanding stemming.
+- Understanding lemmatization.
+- Comparing stemming and lemmatization.
+
+**Text Representation Techniques**
+
+- One-Hot Encoding.
+- Bag of Words.
+- CountVectorizer.
+- N-grams.
+- TF-IDF.
+- Word embeddings.
+- Word2Vec.
+- GloVe.
+
+**TF-IDF Concepts**
+
+- Term Frequency (TF).
+- Inverse Document Frequency (IDF).
+- Understanding document frequency.
+- Importance of term weighting.
+
+### 5. Transformer Architecture & Attention
+
+- Introduction to Transformer architecture.
+- Limitations of traditional sequence-processing approaches.
+- Understanding self-attention.
+- Understanding Query, Key, and Value (Q, K, V).
+- Attention scores.
+- Scaled Dot-Product Attention.
+- Softmax in attention.
+- Multi-Head Attention.
+- Positional Encoding.
+- Feed-Forward Neural Networks.
+- Understanding relationships between tokens.
+- Parallel processing during Transformer training.
+
+**Attention Components**
+
+- Query: What information is a token looking for?
+- Key: What information does each token offer for matching?
+- Value: What information is combined using attention weights?
+
+### 6. BERT – Bidirectional Encoder Representations from Transformers
+
+- Introduction to BERT.
+- Understanding encoder-only Transformer architecture.
+- Bidirectional contextual representations.
+- Understanding contextual embeddings.
+- Masked Language Modeling (MLM).
+- Next Sentence Prediction (NSP).
+- Understanding BERT's pretraining approach.
+- Applications of BERT in NLP.
+
+**Applications**
+
+- Sentiment analysis.
+- Text classification.
+- Named Entity Recognition (NER).
+- Question answering.
+- Semantic understanding.
+
+### 7. Large Language Models (LLMs)
+
+- Introduction to Large Language Models.
+- Understanding the relationship between Generative AI and LLMs.
+- Transformer-based language models.
+- Understanding tokens and tokenization.
+- Understanding model parameters.
+- Context windows.
+- Next-token prediction.
+- Autoregressive text generation.
+- LLM capabilities and limitations.
+
+**Applications**
+
+- Chatbots.
+- Question answering.
+- Text summarization.
+- Translation.
+- Code generation.
+- Content creation.
+
+### 8. LLM Training, Fine-Tuning & Alignment
+
+**Pretraining**
+
+- Understanding the pretraining process.
+- Learning general language patterns.
+- Next-token prediction.
+- Base language models.
+
+**Supervised Fine-Tuning (SFT)**
+
+- Instruction fine-tuning.
+- Training using prompt-response pairs.
+- Adapting pretrained models to follow instructions.
+
+**Parameter-Efficient Fine-Tuning (PEFT)**
+
+- Introduction to PEFT.
+- Low-Rank Adaptation (LoRA).
+- Quantized LoRA (QLoRA).
+- Understanding efficient model adaptation.
+
+**Model Alignment**
+
+- Reinforcement Learning from Human Feedback (RLHF).
+- Reward models.
+- Direct Preference Optimization (DPO).
+- Safety and alignment.
+- Bias testing and monitoring.
+
+### 9. Fine-Tuning vs Retrieval-Augmented Generation (RAG)
+
+**Fine-Tuning**
+
+- Understanding model adaptation.
+- Updating model parameters.
+- Task-specific training.
+- Improving response style and behaviour.
+
+**Retrieval-Augmented Generation**
+
+- Introduction to RAG.
+- Retrieving external information.
+- Supplying retrieved context to an LLM.
+- Grounding responses in external documents.
+- Understanding document-based question answering.
+
+**RAG Workflow**
+
+1. Collect source documents.
+2. Split documents into manageable chunks.
+3. Generate embeddings.
+4. Store embeddings and metadata.
+5. Convert the user query into an embedding.
+6. Retrieve relevant document chunks.
+7. Supply retrieved context to the LLM.
+8. Generate a context-grounded response.
+
+**Comparison**
+
+- Fine-tuning changes model behaviour through parameter updates.
+- RAG supplies external knowledge at inference time.
+- RAG is useful for frequently changing or private information.
+- Fine-tuning is useful for specialised tasks and response formats.
+
+### 10. Vector Databases & Semantic Search
+
+- Understanding vectors and embeddings.
+- Introduction to vector databases.
+- Understanding semantic similarity.
+- Similarity-based retrieval.
+- Nearest-neighbour search.
+- Document chunking.
+- Embedding generation.
+- Metadata storage.
+- Vector indexing.
+- Semantic search in RAG systems.
+
+**Keyword Search vs Semantic Search**
+
+- Keyword search relies on lexical matching.
+- Semantic search retrieves information based on meaning.
+- Understanding when to use each approach.
+- Combining keyword search and semantic search.
+
+### 11. LLM Limitations & Responsible AI
+
+- Understanding hallucinations.
+- Knowledge limitations and outdated information.
+- Context window limitations.
+- Computational requirements.
+- Inconsistent responses.
+- Reasoning limitations.
+- Bias and stereotyping.
+- Privacy and security considerations.
+- Human validation and responsible AI practices.
+
+**Risk Reduction Techniques**
+
+- Grounding responses in trusted sources.
+- Retrieval and source verification.
+- Adversarial testing.
+- Bias evaluation.
+- Monitoring and auditing.
+- Access control.
+- Human review for high-impact decisions.
+
+### 12. Encoder, Decoder & Transformer Variants
+
+- Encoder-only architecture.
+- Decoder-only architecture.
+- Encoder-decoder architecture.
+- Understanding bidirectional attention.
+- Understanding causal attention.
+- Understanding cross-attention.
+- Autoregressive generation.
+- Next-token prediction.
+- Greedy decoding.
+- Sampling.
+- Temperature.
+- Top-k and Top-p sampling.
+
+**Architecture Examples**
+
+| Architecture    | Typical Applications                                   |
+| --------------- | ------------------------------------------------------ |
+| Encoder-only    | Classification, sentiment analysis, NER                |
+| Decoder-only    | Text generation, chatbots, code generation             |
+| Encoder-decoder | Translation, summarization, sequence-to-sequence tasks |
+
+### 13. Generative AI Interview Preparation
+
+Prepared interview-oriented explanations and comparisons for:
+
+- Generative AI vs Discriminative AI.
+- Machine Learning vs Deep Learning.
+- Bag of Words vs TF-IDF.
+- Stemming vs Lemmatization.
+- Word2Vec vs BERT embeddings.
+- BERT vs GPT-style models.
+- Self-Attention vs Cross-Attention.
+- Fine-Tuning vs RAG.
+- Keyword Search vs Semantic Search.
+- Vector databases and their role in RAG.
+- LLM hallucinations.
+- GPT-style autoregressive text generation.
+
+### Study Material
+
+**File:** `GenAI_Concepts_Interview_Study_Guide.pdf`
+
+**Coverage:** Structured study guide covering Generative AI concepts, NLP, Transformers, attention mechanisms, LLMs, fine-tuning, RAG, vector databases, semantic search, and responsible AI.
+
+### Key Learning Outcomes
+
+- Understand the foundations of Generative AI.
+- Explain the evolution of NLP and text representation techniques.
+- Understand Transformer architecture and attention mechanisms.
+- Differentiate BERT, GPT-style models, and LLMs.
+- Understand pretraining, fine-tuning, LoRA, QLoRA, RLHF, and DPO.
+- Explain the RAG pipeline.
+- Understand vector embeddings and semantic retrieval.
+- Identify common LLM limitations and responsible AI practices.
+- Explain core Generative AI concepts confidently in technical interviews.
+
+### Day 14 Files
+
+- `GenAI_Concepts_Interview_Study_Guide.pdf`
+
+---
+
 ## 🛠️ Technologies & Tools
 
 | Category                 | Technologies                     |
@@ -897,6 +1231,10 @@ This section introduces Convolutional Neural Networks using PyTorch by implement
 | Neural Networks          | Perceptron, MLP, CNN             |
 | Computer Vision          | OpenCV                           |
 | Dataset Handling         | Torchvision                      |
+| NLP                      | NLTK, Text Processing, Word2Vec  |
+| Generative AI            | LLMs, Transformers, RAG          |
+| LLM Techniques           | Fine-Tuning, LoRA, QLoRA         |
+| Vector Search            | Embeddings, Vector Databases     |
 | Notebook Environment     | Jupyter Notebook                 |
 | Development Environment  | VS Code                          |
 | Version Control          | Git, GitHub                      |
@@ -982,8 +1320,11 @@ Machine-Learning-Journey/
 │   ├── Lab03-MLP-Tenserflow.ipynb
 │   └── Lab04-ImageToGreyscaleImage.ipynb
 │
-└── Day13/
-    └── Lab01-pytorch.ipynb
+├── Day13/
+│   └── Lab01-pytorch.ipynb
+│
+└── Day14/
+    └── GenAI_Concepts_Interview_Study_Guide.pdf
 ```
 
 ---
@@ -1000,13 +1341,15 @@ Machine-Learning-Journey/
 - [x] Day 11 – Cosine Similarity & Time Series Analysis
 - [x] Day 12 – Perceptron, MLP & Image Processing
 - [x] Day 13 – CNN Using PyTorch
+- [x] Day 14 – Generative AI Concepts & LLM Fundamentals
 - [ ] Advanced Neural Network Architectures
 - [ ] CNN Image Classification Projects
 - [ ] RNN, LSTM and GRU
 - [ ] Advanced Feature Engineering
 - [ ] Model Optimization
 - [ ] Machine Learning Deployment
-- [ ] Generative AI
+- [ ] Practical RAG Implementation
+- [ ] Generative AI Projects
 - [ ] End-to-End Machine Learning Projects
 
 ---
@@ -1034,6 +1377,7 @@ Computer Science student focused on Data Science, Machine Learning, and Artifici
 ### Technical Interests
 
 - Python Programming
+- SQL
 - Data Analysis
 - Machine Learning
 - Statistical Modeling
@@ -1041,6 +1385,7 @@ Computer Science student focused on Data Science, Machine Learning, and Artifici
 - Deep Learning
 - Computer Vision
 - Generative AI
+- Large Language Models
 
 ### Skills & Tools
 
