@@ -2,9 +2,9 @@
 
 A hands-on journey towards becoming a Machine Learning Engineer.
 
-This repository documents my daily learning, practical implementations, experiments, coding exercises, and projects as I progress from Python fundamentals to Machine Learning, Deep Learning, and Generative AI.
+This repository documents my learning journey through Python, Statistics, Data Analysis, Machine Learning, Deep Learning, Computer Vision, and Generative AI.
 
-My focus is on understanding the mathematics behind algorithms, implementing concepts through code, analyzing model performance, and developing practical problem-solving skills.
+The primary focus is on understanding concepts, implementing algorithms through practical coding, experimenting with different approaches, evaluating model performance, and building real-world applications.
 
 ---
 
@@ -14,45 +14,47 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 - Understand Mathematics, Statistics, and Probability for Machine Learning.
 - Perform data cleaning, preprocessing, and Exploratory Data Analysis.
 - Understand Feature Engineering and Feature Selection.
-- Implement Machine Learning algorithms using Python libraries.
+- Implement Machine Learning algorithms using Python.
 - Understand model training, evaluation, and optimization.
 - Explore supervised and unsupervised learning techniques.
+- Learn ensemble learning and dimensionality reduction.
 - Understand similarity measures and time-series analysis.
-- Learn Artificial Neural Networks and Deep Learning fundamentals.
 - Implement neural networks using NumPy, TensorFlow/Keras, and PyTorch.
 - Explore image processing and computer vision.
 - Understand Generative AI, NLP, Transformers, and LLMs.
-- Learn Retrieval-Augmented Generation and vector databases.
+- Learn LLM API integration and document summarization.
+- Explore Retrieval-Augmented Generation and vector databases.
 - Develop end-to-end Machine Learning and Generative AI projects.
 
 ---
 
 ## 📚 Learning Roadmap
 
-| Domain                   | Topics                                                       |
-| ------------------------ | ------------------------------------------------------------ |
-| Python Programming       | Core Python, Data Structures, Functions, Modules             |
-| Mathematics & Statistics | Linear Algebra, Probability, Statistics                      |
-| Data Analysis            | NumPy, Pandas, Data Cleaning, EDA                            |
-| Data Preprocessing       | Missing Values, Outliers, Encoding, Scaling                  |
-| Feature Engineering      | Feature Selection, Transformation, Correlation               |
-| Regression               | Simple, Multiple, Polynomial Regression                      |
-| Regularization           | Ridge, Lasso, Elastic Net                                    |
-| Model Evaluation         | MAE, MSE, RMSE, R² Score                                     |
-| Classification           | Logistic Regression, KNN, Decision Trees, QDA, LDA           |
-| Ensemble Learning        | Voting, Bagging, Boosting, XGBoost                           |
-| Unsupervised Learning    | K-Means, Hierarchical Clustering, PCA                        |
-| Association Rule Mining  | Apriori, Support, Confidence, Lift                           |
-| Similarity Measures      | Cosine Similarity                                            |
-| Time Series Analysis     | Trend, Seasonality, Decomposition, Moving Average            |
-| Deep Learning            | Perceptron, ANN, MLP, CNN, Backpropagation                   |
-| Computer Vision          | Image Processing, Grayscale Conversion, Image Classification |
-| Generative AI            | GANs, VAEs, Diffusion Models, LLMs                           |
-| NLP                      | Tokenization, TF-IDF, Word2Vec, BERT                         |
-| Transformers             | Attention, Self-Attention, Multi-Head Attention              |
-| LLM Engineering          | Fine-Tuning, LoRA, QLoRA, RAG                                |
-| Vector Search            | Embeddings, Vector Databases, Semantic Search                |
-| Responsible AI           | Hallucinations, Bias, Safety, Evaluation                     |
+| Domain | Topics |
+|---|---|
+| Python Programming | Core Python, Data Structures, Functions, Modules |
+| Mathematics & Statistics | Linear Algebra, Probability, Statistics |
+| Data Analysis | NumPy, Pandas, Data Cleaning, EDA |
+| Data Preprocessing | Missing Values, Outliers, Encoding, Scaling |
+| Feature Engineering | Feature Selection, Transformation, Correlation |
+| Regression | Simple, Multiple, Polynomial Regression |
+| Regularization | Ridge, Lasso, Elastic Net |
+| Classification | KNN, Decision Trees, LDA, QDA |
+| Ensemble Learning | Voting, Bagging, Boosting, XGBoost |
+| Unsupervised Learning | K-Means, Hierarchical Clustering, PCA |
+| Association Rule Mining | Apriori, Support, Confidence, Lift |
+| Similarity Measures | Cosine Similarity |
+| Time Series Analysis | Trend, Seasonality, Decomposition, Moving Average |
+| Deep Learning | Perceptron, ANN, MLP, CNN, Backpropagation |
+| Computer Vision | Image Processing, Grayscale Conversion |
+| Generative AI | GANs, VAEs, Diffusion Models, LLMs |
+| NLP | Tokenization, TF-IDF, Word2Vec, BERT |
+| Transformers | Attention, Self-Attention, Multi-Head Attention |
+| LLM Engineering | Fine-Tuning, LoRA, QLoRA, RAG |
+| LLM Integration | REST APIs, Ollama, OpenRouter |
+| Document AI | PDF Extraction, Summarization |
+| Vector Search | Embeddings, Vector Databases, Semantic Search |
+| Responsible AI | Hallucinations, Bias, Safety, Evaluation |
 
 ---
 
@@ -102,7 +104,7 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 - Series and DataFrame.
 - DataFrame creation and inspection.
 - Data types and missing-value identification.
-- Data cleaning and preprocessing concepts.
+- Data cleaning and preprocessing.
 
 **Exploratory Data Analysis**
 
@@ -188,12 +190,12 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 
 ### Practical Labs
 
-| Notebook                                              | Implementation                                      |
-| ----------------------------------------------------- | --------------------------------------------------- |
-| `Lab-01.ipynb`                                        | Variance Inflation Factor (VIF)                     |
-| `Lab-02.ipynb`                                        | Regression data visualization                       |
-| `Lab-03.ipynb`                                        | Linear Regression, Ridge, Lasso and Elastic Net     |
-| `Lab-04.ipynb`                                        | Advertising dataset EDA and model building          |
+| Notebook | Implementation |
+|---|---|
+| `Lab-01.ipynb` | Variance Inflation Factor (VIF) |
+| `Lab-02.ipynb` | Regression data visualization |
+| `Lab-03.ipynb` | Linear Regression, Ridge, Lasso and Elastic Net |
+| `Lab-04.ipynb` | Advertising dataset EDA and model building |
 | `Multiple-Linear-Regression-Housing-Case-Study.ipynb` | Multiple Linear Regression and statistical analysis |
 
 ---
@@ -205,7 +207,6 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 **1. Data Type Handling**
 
 - Understanding data types using `df.info()`.
-- Matching column data types with the data dictionary.
 - Converting object columns into appropriate numerical types.
 - Using `astype()` and `replace()`.
 
@@ -273,8 +274,6 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 
 **Dataset:** Breast Cancer Wisconsin Dataset
 
-**Topics Covered**
-
 - Loading and exploring the dataset.
 - Feature and target selection.
 - Train-test splitting with stratification.
@@ -294,9 +293,9 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 
 **Models Used**
 
-- Logistic Regression
-- Random Forest Classifier
-- Support Vector Machine (SVM)
+- Logistic Regression.
+- Random Forest Classifier.
+- Support Vector Machine (SVM).
 
 **Topics Covered**
 
@@ -309,8 +308,8 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 
 **Observed Results**
 
-- Hard Voting Accuracy: 86.4%
-- Soft Voting Accuracy: 87.2%
+- Hard Voting Accuracy: 86.4%.
+- Soft Voting Accuracy: 87.2%.
 
 **Notebook:** `Lab02-VotingEnsemble.ipynb`
 
@@ -359,9 +358,9 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 
 **Observed Results**
 
-- MSE: 3089.28
-- RMSE: 55.58
-- R² Score: 0.417
+- MSE: 3089.28.
+- RMSE: 55.58.
+- R² Score: 0.417.
 
 **Notebook:** `Lab03-XGBoost.ipynb`
 
@@ -385,7 +384,7 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 - Recall.
 - F1-score.
 
-**Observed Accuracy:** 94.74%
+**Observed Accuracy:** 94.74%.
 
 **Notebook:** `Lab03-XGBoostClassifier.ipynb`
 
@@ -417,7 +416,7 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 - Evaluating model performance.
 - Confusion matrix and classification report.
 
-**Observed Accuracy:** 95.61%
+**Observed Accuracy:** 95.61%.
 
 **Notebook:** `Lab01-KNNClassifier.ipynb`
 
@@ -466,7 +465,7 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 - Comparing cluster distribution with the original target distribution.
 - Evaluating clustering using the Silhouette Score.
 
-**Observed Silhouette Score:** 0.4411
+**Observed Silhouette Score:** 0.4411.
 
 **Notebook:** `Lab03-KMeansClustering.ipynb`
 
@@ -483,7 +482,7 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 - Visualizing clusters using PCA.
 - Evaluating clustering using the Silhouette Score.
 
-**Observed Silhouette Score:** 0.3602
+**Observed Silhouette Score:** 0.3602.
 
 **Notebook:** `Lab04-HierarchicalClustering&Dendogram.ipynb`
 
@@ -512,11 +511,11 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 
 **Observed Results**
 
-- PCA model R² Score: 0.6784
-- Model without PCA R² Score: 0.6815
-- Original Features: 15
-- PCA Components: 12
-- Explained Variance Retention: 95%
+- PCA model R² Score: 0.6784.
+- Model without PCA R² Score: 0.6815.
+- Original Features: 15.
+- PCA Components: 12.
+- Explained Variance Retention: 95%.
 
 **Notebook:** `Lab05-PCA.ipynb`
 
@@ -585,8 +584,8 @@ My focus is on understanding the mathematics behind algorithms, implementing con
 
 **Strong Rule Filtering**
 
-- Confidence >= 0.5
-- Lift > 1
+- Confidence >= 0.5.
+- Lift > 1.
 
 **Notebook:** `Lab04-Apriori&Association.ipynb`
 
@@ -800,19 +799,19 @@ This day focuses on implementing a Convolutional Neural Network using PyTorch fo
 
 **Model Architecture**
 
-| Layer             | Configuration                                        |
-| ----------------- | ---------------------------------------------------- |
-| Input             | 1 × 28 × 28 grayscale image                          |
-| Convolution 1     | 1 input channel, 32 output channels, kernel size 3   |
-| ReLU              | Activation function                                  |
-| Max Pooling 1     | Kernel size 2, stride 2                              |
-| Convolution 2     | 32 input channels, 64 output channels, kernel size 3 |
-| ReLU              | Activation function                                  |
-| Max Pooling 2     | Kernel size 2, stride 2                              |
-| Flatten           | 64 × 5 × 5 features                                  |
-| Fully Connected 1 | 1600 → 128 neurons                                   |
-| Dropout           | Dropout probability 0.5                              |
-| Output Layer      | 128 → 10 classes                                     |
+| Layer | Configuration |
+|---|---|
+| Input | 1 × 28 × 28 grayscale image |
+| Convolution 1 | 1 input channel, 32 output channels, kernel size 3 |
+| ReLU | Activation function |
+| Max Pooling 1 | Kernel size 2, stride 2 |
+| Convolution 2 | 32 input channels, 64 output channels, kernel size 3 |
+| ReLU | Activation function |
+| Max Pooling 2 | Kernel size 2, stride 2 |
+| Flatten | 64 × 5 × 5 features |
+| Fully Connected 1 | 1600 → 128 neurons |
+| Dropout | Dropout probability 0.5 |
+| Output Layer | 128 → 10 classes |
 
 **Model Training**
 
@@ -858,21 +857,21 @@ This day focuses on implementing a Convolutional Neural Network using PyTorch fo
 
 **Training Configuration**
 
-- Batch Size: 64
-- Epochs: 5
-- Optimizer: Adam
-- Learning Rate: 0.001
-- Loss Function: Cross Entropy Loss
-- Number of Output Classes: 10
-- Dropout: 0.5
+- Batch Size: 64.
+- Epochs: 5.
+- Optimizer: Adam.
+- Learning Rate: 0.001.
+- Loss Function: Cross Entropy Loss.
+- Number of Output Classes: 10.
+- Dropout: 0.5.
 
 ### Libraries & Frameworks
 
-- Python
-- PyTorch
-- Torchvision
-- NumPy
-- Matplotlib
+- Python.
+- PyTorch.
+- Torchvision.
+- NumPy.
+- Matplotlib.
 
 ### Key Learning Outcomes
 
@@ -890,8 +889,6 @@ This day focuses on implementing a Convolutional Neural Network using PyTorch fo
 ## Day 14 – Generative AI Concepts & LLM Fundamentals
 
 This day focuses on the foundations of Generative AI, Natural Language Processing, Transformer architecture, Large Language Models, and modern LLM application techniques.
-
-The objective is to build conceptual understanding of Generative AI and prepare for technical interviews and practical implementations.
 
 ### 1. Discriminative vs Generative Models
 
@@ -1101,13 +1098,6 @@ The objective is to build conceptual understanding of Generative AI and prepare 
 7. Supply retrieved context to the LLM.
 8. Generate a context-grounded response.
 
-**Comparison**
-
-- Fine-tuning changes model behaviour through parameter updates.
-- RAG supplies external knowledge at inference time.
-- RAG is useful for frequently changing or private information.
-- Fine-tuning is useful for specialised tasks and response formats.
-
 ### 10. Vector Databases & Semantic Search
 
 - Understanding vectors and embeddings.
@@ -1167,10 +1157,10 @@ The objective is to build conceptual understanding of Generative AI and prepare 
 
 **Architecture Examples**
 
-| Architecture    | Typical Applications                                   |
-| --------------- | ------------------------------------------------------ |
-| Encoder-only    | Classification, sentiment analysis, NER                |
-| Decoder-only    | Text generation, chatbots, code generation             |
+| Architecture | Typical Applications |
+|---|---|
+| Encoder-only | Classification, sentiment analysis, NER |
+| Decoder-only | Text generation, chatbots, code generation |
 | Encoder-decoder | Translation, summarization, sequence-to-sequence tasks |
 
 ### 13. Generative AI Interview Preparation
@@ -1194,19 +1184,18 @@ Prepared interview-oriented explanations and comparisons for:
 
 **File:** `GenAI_Concepts_Interview_Study_Guide.pdf`
 
-**Coverage:** Structured study guide covering Generative AI concepts, NLP, Transformers, attention mechanisms, LLMs, fine-tuning, RAG, vector databases, semantic search, and responsible AI.
+**Coverage:** Generative AI concepts, NLP, Transformers, attention mechanisms, LLMs, fine-tuning, RAG, vector databases, semantic search, and responsible AI.
 
 ### Key Learning Outcomes
 
 - Understand the foundations of Generative AI.
-- Explain the evolution of NLP and text representation techniques.
+- Explain NLP and text representation techniques.
 - Understand Transformer architecture and attention mechanisms.
 - Differentiate BERT, GPT-style models, and LLMs.
 - Understand pretraining, fine-tuning, LoRA, QLoRA, RLHF, and DPO.
 - Explain the RAG pipeline.
 - Understand vector embeddings and semantic retrieval.
 - Identify common LLM limitations and responsible AI practices.
-- Explain core Generative AI concepts confidently in technical interviews.
 
 ### Day 14 Files
 
@@ -1214,34 +1203,198 @@ Prepared interview-oriented explanations and comparisons for:
 
 ---
 
-## 🛠️ Technologies & Tools
+## Day 15 – Generative AI API Integration & PDF Summarization
 
-| Category                 | Technologies                     |
-| ------------------------ | -------------------------------- |
-| Programming              | Python                           |
-| Data Manipulation        | NumPy, Pandas                    |
-| Visualization            | Matplotlib, Seaborn              |
-| Machine Learning         | Scikit-learn, XGBoost            |
-| Statistical Modeling     | Statsmodels                      |
-| Association Rule Mining  | Mlxtend, Apriori                 |
-| Clustering               | K-Means, Hierarchical Clustering |
-| Dimensionality Reduction | PCA                              |
-| Time Series Analysis     | Pandas, Statsmodels              |
-| Deep Learning            | TensorFlow, Keras, PyTorch       |
-| Neural Networks          | Perceptron, MLP, CNN             |
-| Computer Vision          | OpenCV                           |
-| Dataset Handling         | Torchvision                      |
-| NLP                      | NLTK, Text Processing, Word2Vec  |
-| Generative AI            | LLMs, Transformers, RAG          |
-| LLM Techniques           | Fine-Tuning, LoRA, QLoRA         |
-| Vector Search            | Embeddings, Vector Databases     |
-| Notebook Environment     | Jupyter Notebook                 |
-| Development Environment  | VS Code                          |
-| Version Control          | Git, GitHub                      |
+This day focuses on connecting Python applications with Large Language Models using REST APIs, working with locally hosted models through Ollama, integrating cloud-based LLMs through OpenRouter, and building a PDF summarization workflow.
+
+### 1. Connecting Python with a Local LLM Using Ollama
+
+**Model:** Llama 3.2
+
+**Topics Covered**
+
+- Introduction to Ollama.
+- Understanding locally hosted Large Language Models.
+- Running LLMs on a local machine.
+- Understanding REST APIs.
+- Understanding HTTP requests and responses.
+- Using Python's `requests` library.
+- Sending POST requests to an LLM API endpoint.
+- Understanding API URLs and endpoints.
+- Creating request payloads using Python dictionaries.
+- Passing model names and prompts.
+- Understanding the `stream` parameter.
+- Receiving responses in JSON format.
+- Extracting generated text from API responses.
+- Handling HTTP errors using `raise_for_status()`.
+
+**Practical Workflow**
+
+1. Import the `requests` library.
+2. Define the local Ollama API endpoint.
+3. Specify the Llama 3.2 model.
+4. Prepare a prompt for the model.
+5. Create the JSON request payload.
+6. Send an HTTP POST request.
+7. Receive the model response.
+8. Parse the JSON response.
+9. Extract and display the generated text.
+
+**API Endpoint**
+
+`http://localhost:11434/api/generate`
+
+**Notebook:** `Lab01.ipynb`
+
+### 2. PDF Summarization Using a Local LLM
+
+**Libraries Used**
+
+- `requests`
+- `pypdf`
+
+**Model:** Llama 3.2 through Ollama.
+
+**Topics Covered**
+
+- Understanding PDF text extraction.
+- Reading PDF documents using `PdfReader`.
+- Extracting text from individual PDF pages.
+- Combining extracted text into a single string.
+- Handling pages where text extraction returns no content.
+- Limiting extracted text using character truncation.
+- Creating prompts dynamically using f-strings.
+- Sending document content to a locally hosted LLM.
+- Generating concise summaries.
+- Displaying the generated summary.
+- Handling API errors.
+
+**Practical Workflow**
+
+1. Import `requests` and `PdfReader`.
+2. Create a function to extract text from a PDF.
+3. Accept the PDF filename from the user.
+4. Read the PDF document.
+5. Extract and combine text from all pages.
+6. Limit the extracted text to a specified character count.
+7. Construct a summarization prompt.
+8. Send the prompt to the local Ollama API.
+9. Receive the LLM-generated response.
+10. Display the summary in five bullet points.
+
+**API Endpoint**
+
+`http://localhost:11434/api/generate`
+
+**Notebook:** `Lab02-SummarizeaPDF.ipynb`
+
+### 3. PDF Summarization Using OpenRouter
+
+This practical extends the PDF summarization workflow by connecting to a cloud-based LLM API through OpenRouter.
+
+**Topics Covered**
+
+- Introduction to OpenRouter.
+- Understanding cloud-based LLM API integration.
+- Working with API authentication.
+- Using environment variables to store API keys.
+- Accessing environment variables using `os.getenv()`.
+- Understanding HTTP authorization headers.
+- Sending requests to the OpenRouter Chat Completions API.
+- Understanding chat message structures.
+- Passing user prompts through the `messages` parameter.
+- Extracting generated content from JSON responses.
+- Handling API errors using `raise_for_status()`.
+
+**Practical Workflow**
+
+1. Import `os`, `requests`, and `PdfReader`.
+2. Retrieve the API key from the environment variable `OPENROUTER_API_KEY`.
+3. Validate that the API key is available.
+4. Accept the PDF filename from the user.
+5. Extract text from the PDF.
+6. Limit the extracted content to a specified character count.
+7. Prepare the summarization prompt.
+8. Configure the authorization and content-type headers.
+9. Send a POST request to OpenRouter.
+10. Receive the model response.
+11. Extract the generated summary.
+12. Display the summary in five concise bullet points.
+
+**API Endpoint**
+
+`https://openrouter.ai/api/v1/chat/completions`
+
+**Model Configuration**
+
+`openrouter/free`
+
+**Notebook:** `Lab02-SummarizeaPDF.ipynb`
+
+### 4. Local LLM vs Cloud-Based LLM API
+
+| Parameter | Ollama | OpenRouter |
+|---|---|---|
+| Execution | Locally hosted model | Cloud-based API |
+| Connectivity | Local server connection | Internet connection |
+| Authentication | No cloud API key required for local access | API key required |
+| Model Access | Models available through local Ollama installation | Models available through OpenRouter |
+| Data Processing | Processed by the local model | Sent to the cloud API provider |
+| Cost | Depends on local hardware and electricity | Depends on selected model and provider |
+| Example | Llama 3.2 | `openrouter/free` |
+
+### 5. Key Learning Outcomes
+
+- Understand how Python applications communicate with LLMs.
+- Understand REST API fundamentals.
+- Send POST requests using the `requests` library.
+- Work with JSON request payloads and responses.
+- Connect to a locally hosted LLM using Ollama.
+- Generate responses using Llama 3.2.
+- Extract text from PDF documents using `pypdf`.
+- Build a document summarization workflow.
+- Integrate cloud-based LLM APIs through OpenRouter.
+- Understand API authentication and environment variables.
+- Compare local and cloud-based LLM integration approaches.
+
+### Day 15 Files
+
+- `Lab01.ipynb` – REST API integration with Ollama and Llama 3.2.
+- `Lab02-SummarizeaPDF.ipynb` – PDF text extraction and summarization using Ollama and OpenRouter.
 
 ---
 
-## 📂 Repository Structure
+# 🛠️ Technologies & Tools
+
+| Category | Technologies |
+|---|---|
+| Programming | Python |
+| Data Manipulation | NumPy, Pandas |
+| Visualization | Matplotlib, Seaborn |
+| Machine Learning | Scikit-learn, XGBoost |
+| Statistical Modeling | Statsmodels |
+| Association Rule Mining | Mlxtend, Apriori |
+| Clustering | K-Means, Hierarchical Clustering |
+| Dimensionality Reduction | PCA |
+| Time Series Analysis | Pandas, Statsmodels |
+| Deep Learning | TensorFlow, Keras, PyTorch |
+| Neural Networks | Perceptron, MLP, CNN |
+| Computer Vision | OpenCV |
+| Dataset Handling | Torchvision |
+| NLP | Text Processing, Word2Vec, BERT |
+| Generative AI | LLMs, Transformers, RAG |
+| LLM Techniques | Fine-Tuning, LoRA, QLoRA |
+| LLM Integration | Ollama, OpenRouter |
+| API Development/Integration | REST APIs, HTTP, JSON, Requests |
+| Document Processing | pypdf |
+| Vector Search | Embeddings, Vector Databases |
+| Notebook Environment | Jupyter Notebook |
+| Development Environment | VS Code |
+| Version Control | Git, GitHub |
+
+---
+
+# 📂 Repository Structure
 
 ```text
 Machine-Learning-Journey/
@@ -1323,13 +1476,17 @@ Machine-Learning-Journey/
 ├── Day13/
 │   └── Lab01-pytorch.ipynb
 │
-└── Day14/
-    └── GenAI_Concepts_Interview_Study_Guide.pdf
+├── Day14/
+│   └── GenAI_Concepts_Interview_Study_Guide.pdf
+│
+└── Day15/
+    ├── Lab01.ipynb
+    └── Lab02-SummarizeaPDF.ipynb
 ```
 
 ---
 
-## 📈 Learning Progress
+# 📈 Learning Progress
 
 - [x] Day 01 – Python Fundamentals & Data Processing
 - [x] Day 04 – Pandas, EDA & Linear Regression
@@ -1342,6 +1499,7 @@ Machine-Learning-Journey/
 - [x] Day 12 – Perceptron, MLP & Image Processing
 - [x] Day 13 – CNN Using PyTorch
 - [x] Day 14 – Generative AI Concepts & LLM Fundamentals
+- [x] Day 15 – LLM API Integration & PDF Summarization
 - [ ] Advanced Neural Network Architectures
 - [ ] CNN Image Classification Projects
 - [ ] RNN, LSTM and GRU
@@ -1354,7 +1512,7 @@ Machine-Learning-Journey/
 
 ---
 
-## 💡 Learning Philosophy
+# 💡 Learning Philosophy
 
 My learning approach focuses on:
 
@@ -1368,7 +1526,7 @@ My learning approach focuses on:
 
 ---
 
-## 👨‍💻 About Me
+# 👨‍💻 About Me
 
 **Aagman Tiwari**
 
